@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T13:14:12Z",
+  "generated_at": "2026-11-29T21:42:33Z",
   "items": [
     {
       "id": "da5f1b43cf4f3e3ee7e2c5eb41230799",
@@ -1382,26 +1382,6 @@
       "relevance_score": 0.0
     },
     {
-      "id": "af7ed5f098ba535acc37f0eb706e1f79",
-      "title": "apache/airflow: airflow-ctl/0.1.6",
-      "url": "https://github.com/apache/airflow/releases/tag/airflow-ctl%2F0.1.6",
-      "source": "GitHub Releases (apache)",
-      "published_at": "2026-11-22T18:25:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
-    },
-    {
-      "id": "8ad128458a10256264ffb7799f980a78",
-      "title": "GPT-6.2 Astra vs. Claude Fable 5.2: Astra’s launch got mixed reviews, but it tested well here",
-      "url": "https://thenewstack.io/gpt-6-2-astra-vs-claude-fable-5-2/",
-      "source": "The New Stack",
-      "published_at": "2026-11-22T15:00:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
-    },
-    {
       "id": "dea58a778b38e7256cf4e5c2195c62d0",
       "title": "Why my local Docker registry broke the day I upgraded",
       "url": "https://dev.to/alexgeorgiev17/why-my-local-docker-registry-broke-the-day-i-upgraded-3olg",
@@ -1978,21 +1958,6 @@
       "relevance_score": 0.0
     },
     {
-      "id": "3605b1530bfb3bf413045c7dfff432c0",
-      "title": "2026-11-22: I deployed third-generation FSx for ONTAP in us-east-1. Deployable Regions and documented limits that disagree",
-      "url": "https://dev.to/aws-builders/2026-11-22-i-deployed-third-generation-fsx-for-ontap-in-us-east-1-deployable-regions-and-hef",
-      "source": "Dev.to",
-      "published_at": "2026-11-22T13:55:28Z",
-      "summary": "Key points (checked 2026-11-22):   I deployed third-generation file systems (SINGLE_AZ_3,...",
-      "tags": [
-        "aws",
-        "storage",
-        "cloud",
-        "devops"
-      ],
-      "relevance_score": 0.0
-    },
-    {
       "id": "d3b62a63951135b4ddbe53037ed259bf",
       "title": "langchain-ai/langchain: langchain-core==1.8.5",
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.8.5",
@@ -2566,6 +2531,56 @@
         "devops",
         "observability",
         "ai"
+      ],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "a9ed85c8238eb10d1e2fef331a2c608a",
+      "title": "Who Pages You When Your Incident Bot Breaks?",
+      "url": "https://dev.to/le_beltagy/who-pages-you-when-your-incident-bot-breaks-19g3",
+      "source": "Dev.to",
+      "published_at": "2026-11-29T18:30:27Z",
+      "summary": "An AWS incident response drill for the failure nobody gets paged about, with two diagrams and a five-case Python exercise.",
+      "tags": [
+        "aws",
+        "security",
+        "devops",
+        "sre"
+      ],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "c28f019b3daf9127d84dfa8328613c57",
+      "title": "Three AI agents share one IAM role. Which one ran up the bill?",
+      "url": "https://thenewstack.io/attribute-aws-ai-spend/",
+      "source": "The New Stack",
+      "published_at": "2026-11-29T16:00:00+00:00",
+      "summary": "",
+      "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "4a50705bba7899f5854a8e0c5f2d8181",
+      "title": "Why giving AI agents more data can actually make them less reliable",
+      "url": "https://thenewstack.io/ai-agent-data-reliability/",
+      "source": "The New Stack",
+      "published_at": "2026-11-29T15:00:00+00:00",
+      "summary": "",
+      "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "a5fcb5407f7ad25a274ae715b44feb4e",
+      "title": "Watching App Platform autoscale a small Flask app",
+      "url": "https://dev.to/remdore/watching-app-platform-autoscale-a-small-flask-app-1ag2",
+      "source": "Dev.to",
+      "published_at": "2026-11-25T17:16:13Z",
+      "summary": "App Platform can add instances to a service on its own, based on CPU or on requests per second. I...",
+      "tags": [
+        "digitalocean",
+        "devops",
+        "python",
+        "cloud"
       ],
       "relevance_score": 0.0
     }
