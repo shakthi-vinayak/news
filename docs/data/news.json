@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T10:32:46Z",
+  "generated_at": "2026-12-05T20:21:39Z",
   "items": [
     {
       "id": "da5f1b43cf4f3e3ee7e2c5eb41230799",
@@ -1262,26 +1262,6 @@
       "relevance_score": 0.0
     },
     {
-      "id": "321f50acf123256853a9d42f1aefc8bb",
-      "title": "apache/airflow: providers-vertica/4.4.2",
-      "url": "https://github.com/apache/airflow/releases/tag/providers-vertica%2F4.4.2",
-      "source": "GitHub Releases (apache)",
-      "published_at": "2026-11-23T19:17:52+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
-    },
-    {
-      "id": "193b5fdd3fcd952cfdd618639d6da1fb",
-      "title": "apache/airflow: providers-standard/1.22.0",
-      "url": "https://github.com/apache/airflow/releases/tag/providers-standard%2F1.22.0",
-      "source": "GitHub Releases (apache)",
-      "published_at": "2026-11-23T19:17:51+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
-    },
-    {
       "id": "663c51335debe263605bdd6dd3301baa",
       "title": "New guidance to optimize Git performance in Azure Repos",
       "url": "https://devblogs.microsoft.com/devops/new-guidance-to-optimize-git-performance-in-azure-repos/",
@@ -1372,36 +1352,11 @@
       "relevance_score": 0.0
     },
     {
-      "id": "b273b288569461f5659ee217ffa0a022",
-      "title": "I killed a SQLite writer mid-commit to see what would survive",
-      "url": "https://dev.to/alexgeorgiev17/i-killed-a-sqlite-writer-mid-commit-to-see-what-would-survive-b38",
-      "source": "Dev.to",
-      "published_at": "2026-11-28T11:00:00Z",
-      "summary": "I killed and corrupted a WAL-mode SQLite database on purpose: an uncommitted transaction vanished cleanly, but chopping 200 bytes off an otherwise-good WAL file threw away a whole 50-row commit instead of just the damaged part.",
-      "tags": [
-        "sqlite",
-        "database",
-        "performance",
-        "devops"
-      ],
-      "relevance_score": 0.0
-    },
-    {
       "id": "6b1cbd88401333062f77e2b70f29bb98",
       "title": "CloudBolt wants to show which Kubernetes pods run up the GPU bill",
       "url": "https://thenewstack.io/cloudbolt-gpu-cost-kubernetes/",
       "source": "The New Stack",
       "published_at": "2026-11-28T20:51:19+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
-    },
-    {
-      "id": "c24390374ea7d4728098186ef96a0dcc",
-      "title": "Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states.",
-      "url": "https://thenewstack.io/karpathy-claude-code-map/",
-      "source": "The New Stack",
-      "published_at": "2026-11-28T15:30:00+00:00",
       "summary": "",
       "tags": [],
       "relevance_score": 0.0
@@ -2089,21 +2044,6 @@
         "CI/CD"
       ],
       "relevance_score": 0.7
-    },
-    {
-      "id": "2c14c93aacf4e92b3430af7e6459027e",
-      "title": "Your CSP cannot see the WebRTC card skimmer. I built a one-command check for your checkout page.",
-      "url": "https://dev.to/techdevfun/your-csp-cannot-see-the-webrtc-card-skimmer-i-built-a-one-command-check-for-your-checkout-page-4gn7",
-      "source": "Dev.to",
-      "published_at": "2026-11-28T12:16:17Z",
-      "summary": "The week before Black Friday, card skimmers hit five big retailers and eighty US newspaper checkouts....",
-      "tags": [
-        "typescript",
-        "cli",
-        "security",
-        "devops"
-      ],
-      "relevance_score": 0.0
     },
     {
       "id": "aa484a56698d0ba0a867d761ff1aa7b2",
@@ -2842,6 +2782,146 @@
         "terraform",
         "azure",
         "aws"
+      ],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "fd8ad08fb443de02252fcd1639223727",
+      "title": "AlloyDB Without Lock-In: Omni Local Parity, pglogical Migration, and Safe Exit",
+      "url": "https://dev.to/gde/alloydb-without-lock-in-omni-local-parity-pglogical-migration-and-safe-exit-m88",
+      "source": "Dev.to",
+      "published_at": "2026-12-05T19:25:13Z",
+      "summary": "Prove portability before you commit: match production semantics locally with AlloyDB Omni, choose PSA...",
+      "tags": [
+        "alloydb",
+        "postgres",
+        "devops",
+        "googlecloud"
+      ],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "47c2b96cdf9da35cc663e2e0856a446e",
+      "title": "Logtide 1.8.0: Our p95 Was Wrong (Metrics Rebuilt, Plus MCP for AI Agents)",
+      "url": "https://dev.to/polliog/logtide-180-our-p95-was-wrong-metrics-rebuilt-plus-mcp-for-ai-agents-2fib",
+      "source": "Dev.to",
+      "published_at": "2026-12-05T18:14:37Z",
+      "summary": "The 1.7.0 post ended with a list of what was next: UPS and RAID monitoring, Redfish, per-host...",
+      "tags": [
+        "opensource",
+        "devops",
+        "monitoring",
+        "mcp"
+      ],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "3f209d9202ad283f4ff5580d79929269",
+      "title": "We have high output but low confidence: 11 leaders on the AI agent trust problem",
+      "url": "https://thenewstack.io/ai-agent-trust-gap/",
+      "source": "The New Stack",
+      "published_at": "2026-12-05T17:00:00+00:00",
+      "summary": "",
+      "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "e8b33a2d8104acb4713cb2fd77d4e2cc",
+      "title": "ollama/ollama: v0.40.22",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
+      "source": "GitHub Releases (ollama)",
+      "published_at": "2026-12-05T16:41:42+00:00",
+      "summary": "",
+      "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "f2c1bd05998a03ec9e037010891ba3ff",
+      "title": "Why are we still fighting agents over code review?",
+      "url": "https://thenewstack.io/review-decisions-not-diffs/",
+      "source": "The New Stack",
+      "published_at": "2026-12-05T16:30:00+00:00",
+      "summary": "",
+      "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "d6890227c67eb5b12674ba5877562345",
+      "title": "When the Agent Causes the Incident, Whose Name Goes in the Postmortem?",
+      "url": "https://dev.to/debashish_ghosal/when-the-agent-causes-the-incident-whose-name-goes-in-the-postmortem-123k",
+      "source": "Dev.to",
+      "published_at": "2026-12-05T16:00:00Z",
+      "summary": "When the Agent Causes the Incident, Whose Name Goes in the Postmortem?   The agent made the...",
+      "tags": [
+        "discuss",
+        "ai",
+        "career",
+        "devops"
+      ],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "13a264e25e0147065f28beed10d805c6",
+      "title": "Anthropic packaged the software factory. Verification is the piece you need to build.",
+      "url": "https://thenewstack.io/claude-ship-verification-bottleneck/",
+      "source": "The New Stack",
+      "published_at": "2026-12-05T15:30:00+00:00",
+      "summary": "",
+      "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "e10dc4ef80e3f89bbcc67619bbb48815",
+      "title": "Your coffee breaks could be driving up your Claude API bill — Anthropic explains why",
+      "url": "https://thenewstack.io/claude-prompt-cache-costs/",
+      "source": "The New Stack",
+      "published_at": "2026-12-05T15:30:00+00:00",
+      "summary": "",
+      "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "9319c0b794580d38046ae99eaa4628d3",
+      "title": "apache/airflow: providers-snowflake/6.22.0rc1",
+      "url": "https://github.com/apache/airflow/releases/tag/providers-snowflake%2F6.22.0rc1",
+      "source": "GitHub Releases (apache)",
+      "published_at": "2026-12-05T14:03:36+00:00",
+      "summary": "",
+      "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "ab24a8e4211317cfa0014de8c41c811c",
+      "title": "apache/airflow: providers-standard/1.22.1rc1",
+      "url": "https://github.com/apache/airflow/releases/tag/providers-standard%2F1.22.1rc1",
+      "source": "GitHub Releases (apache)",
+      "published_at": "2026-12-05T14:03:36+00:00",
+      "summary": "",
+      "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "982082de25e7111cf827ec3801c5f4a9",
+      "title": "apache/airflow: providers-trino/7.0.1rc1",
+      "url": "https://github.com/apache/airflow/releases/tag/providers-trino%2F7.0.1rc1",
+      "source": "GitHub Releases (apache)",
+      "published_at": "2026-12-05T14:03:36+00:00",
+      "summary": "",
+      "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "4f24f4386998517820ab07396680b2b9",
+      "title": "What happens to MongoDB writes when the primary dies",
+      "url": "https://dev.to/alexgeorgiev17/what-happens-to-mongodb-writes-when-the-primary-dies-4c9g",
+      "source": "Dev.to",
+      "published_at": "2026-12-05T11:00:00Z",
+      "summary": "I killed a MongoDB primary mid-write with SIGKILL and measured a write outage of roughly 10.4 seconds across three trials, while asking the same primary to step down gracefully produced no failed writes at all.",
+      "tags": [
+        "mongodb",
+        "database",
+        "devops",
+        "performance"
       ],
       "relevance_score": 0.0
     }
