@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:07:20Z",
+  "generated_at": "2026-12-09T04:50:11Z",
   "items": [
     {
       "id": "da5f1b43cf4f3e3ee7e2c5eb41230799",
@@ -27,9 +27,12 @@
       "url": "https://www.usenix.org/publications/loginonline/evolution-sre-google",
       "source": "Hacker News",
       "published_at": "2025-01-03T11:38:49Z",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Explores how Google's SRE role has evolved over time, from early practices to current standards.",
+      "tags": [
+        "SRE",
+        "DevOps"
+      ],
+      "relevance_score": 0.9
     },
     {
       "id": "d29311c4eb383d3f9952e701ac9e775c",
@@ -47,9 +50,13 @@
       "url": "https://dougseven.com/2014/04/17/knightmare-a-devops-cautionary-tale/",
       "source": "Hacker News",
       "published_at": "2023-09-10T20:07:12Z",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Classic post-mortem of Knight Capital's $440M loss caused by a failed deployment and legacy code, illustrating the critical importance of deployment safety and operational rigor.",
+      "tags": [
+        "DevOps",
+        "SRE",
+        "Platform Engineering"
+      ],
+      "relevance_score": 0.95
     },
     {
       "id": "481a9e99c97db012dbac59a3c40a32d1",
@@ -57,9 +64,12 @@
       "url": "https://blog.massdriver.cloud/posts/devops-is-bullshit/",
       "source": "Hacker News",
       "published_at": "2023-06-16T10:00:42Z",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Opinion piece arguing that DevOps has become a meaningless buzzword and that platform engineering is the necessary evolution for scalable infrastructure ownership.",
+      "tags": [
+        "DevOps",
+        "Platform Engineering"
+      ],
+      "relevance_score": 0.9
     },
     {
       "id": "403515ab9aed8cbe9811fa6b21ee4092",
@@ -67,9 +77,13 @@
       "url": "https://9to5mac.com/2023/02/27/lastpass-devops-engineers-hacked/",
       "source": "Hacker News",
       "published_at": "2023-02-28T03:21:53Z",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Details how a compromised DevOps engineer's machine led to the LastPass breach, underscoring the critical need for securing privileged access and supply chain hygiene.",
+      "tags": [
+        "Security",
+        "DevOps",
+        "SRE"
+      ],
+      "relevance_score": 0.9
     },
     {
       "id": "6042fd51da2e0e816007fa74faa00ea4",
@@ -87,9 +101,12 @@
       "url": "https://blog.massdriver.cloud/devops-is-bullshit",
       "source": "Hacker News",
       "published_at": "2022-10-20T14:16:22Z",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Follow-up article expanding on why traditional DevOps models fail and advocating for internal developer platforms to reduce cognitive load and improve velocity.",
+      "tags": [
+        "DevOps",
+        "Platform Engineering"
+      ],
+      "relevance_score": 0.9
     },
     {
       "id": "448565d2998e2ae18dd819a237eb256b",
@@ -97,9 +114,12 @@
       "url": "https://www.willett.io/posts/precepts/",
       "source": "Hacker News",
       "published_at": "2022-10-17T06:36:32Z",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Learn key precepts for building software with the mindset and practices of a site reliability engineer.",
+      "tags": [
+        "SRE",
+        "DevOps"
+      ],
+      "relevance_score": 0.85
     },
     {
       "id": "f9ac267abcb3170b592dae485bd65374",
@@ -107,9 +127,12 @@
       "url": "https://leebriggs.co.uk/blog/2022/06/21/devops-is-a-failure",
       "source": "Hacker News",
       "published_at": "2022-06-26T19:50:48Z",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Contends that DevOps failed to deliver on its promises due to cultural resistance and tooling sprawl, calling for a shift toward platform-centric models with clear abstractions.",
+      "tags": [
+        "DevOps",
+        "Platform Engineering"
+      ],
+      "relevance_score": 0.85
     },
     {
       "id": "0e87f2b5041125b7f80c073b38e27b44",
@@ -117,9 +140,13 @@
       "url": "https://news.ycombinator.com/item?id=31580763",
       "source": "Hacker News",
       "published_at": "2022-06-01T12:19:43Z",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Hacker News discussion questioning why DevOps roles proliferate despite Kubernetes' promise of simplification, touching on platform complexity and organizational dynamics.",
+      "tags": [
+        "Kubernetes",
+        "DevOps",
+        "Platform Engineering"
+      ],
+      "relevance_score": 0.85
     },
     {
       "id": "0d7ac5ff07b77845fe92655fead4c709",
@@ -147,9 +174,13 @@
       "url": "https://www.infoq.com/articles/chaos-engineering-observability-visual-metaphors/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=DevOps",
       "source": "InfoQ DevOps",
       "published_at": "2022-05-02T14:00:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Explores visual metaphors to enhance chaos engineering and observability practices for resilient systems.",
+      "tags": [
+        "DevOps",
+        "SRE",
+        "Observability"
+      ],
+      "relevance_score": 0.92
     },
     {
       "id": "7a0aab6a30ec48d23c92eb575f9318cf",
@@ -157,9 +188,13 @@
       "url": "https://www.infoq.com/news/2022/04/iasql-aws-infrastructure-cloud/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=DevOps",
       "source": "InfoQ DevOps",
       "published_at": "2022-04-30T06:22:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Announces open‑source SaaS IaSQL that lets users define AWS infrastructure using SQL.",
+      "tags": [
+        "Cloud",
+        "DevOps",
+        "Terraform"
+      ],
+      "relevance_score": 0.85
     },
     {
       "id": "4b3e8059368ba2ee8ebc833bbf6f8bb8",
@@ -167,9 +202,12 @@
       "url": "https://www.infoq.com/news/2022/04/amazon-aurora-serverless-v2/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=DevOps",
       "source": "InfoQ DevOps",
       "published_at": "2022-04-29T12:00:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "AWS releases Aurora Serverless v2, enabling independent scaling of compute and storage.",
+      "tags": [
+        "Cloud",
+        "DevOps"
+      ],
+      "relevance_score": 0.8
     },
     {
       "id": "a9b01efd3e282550f4dca22d4bbcde6b",
@@ -177,9 +215,12 @@
       "url": "https://wolfoliver.medium.com/the-big-devops-misunderstanding-8435a910a5fd",
       "source": "Hacker News",
       "published_at": "2021-12-19T20:07:33Z",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Debunks a common misconception that hinders effective DevOps practices.",
+      "tags": [
+        "DevOps",
+        "SRE"
+      ],
+      "relevance_score": 0.7
     },
     {
       "id": "69a17ec62818aa05133e1ccca6190b96",
@@ -187,9 +228,14 @@
       "url": "https://news.ycombinator.com/item?id=28838132",
       "source": "Hacker News",
       "published_at": "2021-10-12T10:35:11Z",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Hacker News thread where solo founders share lightweight DevOps strategies — favoring managed services, IaC, and automation to minimize operational burden.",
+      "tags": [
+        "DevOps",
+        "Cloud",
+        "CI/CD",
+        "Terraform"
+      ],
+      "relevance_score": 0.75
     },
     {
       "id": "a82f9e1a38c99f9aa8e4d1e5d8256c7c",
@@ -197,9 +243,13 @@
       "url": "https://tech.channable.com/posts/2021-04-09-nix-is-the-ultimate-devops-toolkit.html",
       "source": "Hacker News",
       "published_at": "2021-04-09T10:20:33Z",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Makes the case for Nix as a reproducible, declarative toolchain that solves environment drift across dev, CI, and production — positioning it as a DevOps force multiplier.",
+      "tags": [
+        "DevOps",
+        "Platform Engineering",
+        "CI/CD"
+      ],
+      "relevance_score": 0.85
     },
     {
       "id": "a066a7a4ffb339af44c7c9d023766061",
@@ -207,9 +257,12 @@
       "url": "https://github.com/upgundecha/howtheysre",
       "source": "Hacker News",
       "published_at": "2021-02-16T03:36:06Z",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "A GitHub collection documenting real-world SRE experiences and patterns from various teams.",
+      "tags": [
+        "SRE",
+        "DevOps"
+      ],
+      "relevance_score": 0.9
     },
     {
       "id": "774e01aa0b6c9e328c8e0f6ac7d02338",
@@ -217,9 +270,13 @@
       "url": "https://offensi.com/2020/08/18/how-to-contact-google-sre-dropping-a-shell-in-cloud-sql/",
       "source": "Hacker News",
       "published_at": "2020-08-19T20:32:55Z",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "A guide shows how to gain shell access to Google Cloud SQL to contact SREs, highlighting a security vulnerability.",
+      "tags": [
+        "Cloud",
+        "SRE",
+        "Security"
+      ],
+      "relevance_score": 0.5
     },
     {
       "id": "9dc231c8e77b4472d1be5a5f7a048368",
@@ -227,9 +284,13 @@
       "url": "https://blog.pipetail.io/posts/2020-05-04-most-common-mistakes-k8s/",
       "source": "Hacker News",
       "published_at": "2020-05-17T11:48:58Z",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Highlights frequent Kubernetes missteps and how to avoid them for smoother operations.",
+      "tags": [
+        "Kubernetes",
+        "DevOps",
+        "SRE"
+      ],
+      "relevance_score": 0.92
     },
     {
       "id": "543f30e227ce7854f6cf60fd27347f58",
@@ -247,9 +308,12 @@
       "url": "https://gitlab.com/gitlab-com/www-gitlab-com/issues/5555",
       "source": "Hacker News",
       "published_at": "2019-11-03T22:56:38Z",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Gitlab may stop hiring SRE and support engineers in China and Russia, sparking concerns about operational coverage in those regions.",
+      "tags": [
+        "SRE",
+        "DevOps"
+      ],
+      "relevance_score": 0.6
     },
     {
       "id": "df7d71615df23ee65cdf709d74449067",
@@ -257,9 +321,12 @@
       "url": "https://www.darkcoding.net/software/a-developer-goes-to-a-devops-conference/",
       "source": "Hacker News",
       "published_at": "2019-09-28T15:43:04Z",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "A developer's perspective on attending a DevOps conference, highlighting cultural gaps between dev and ops and the tooling overload faced by practitioners.",
+      "tags": [
+        "DevOps",
+        "Platform Engineering"
+      ],
+      "relevance_score": 0.8
     },
     {
       "id": "2103d191869e61005c9ecc67ff850245",
@@ -277,9 +344,13 @@
       "url": "https://matthias-endler.de/2019/maybe-you-dont-need-kubernetes/",
       "source": "Hacker News",
       "published_at": "2019-03-22T21:18:44Z",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Explores scenarios where Kubernetes may be unnecessary for certain workloads.",
+      "tags": [
+        "Kubernetes",
+        "DevOps",
+        "Containers"
+      ],
+      "relevance_score": 0.8
     },
     {
       "id": "1824b5a0914f7fce6a2413c124715a5c",
@@ -307,9 +378,12 @@
       "url": "https://services.google.com/fh/files/misc/the-site-reliability-workbook-next18.pdf",
       "source": "Hacker News",
       "published_at": "2018-07-26T03:41:11Z",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "The Site Reliability Workbook provides practical SRE practices and is available as a PDF from Google.",
+      "tags": [
+        "SRE",
+        "DevOps"
+      ],
+      "relevance_score": 0.9
     },
     {
       "id": "9fc4cd83b53783d0d0b2e38d78f7e77d",
@@ -317,9 +391,12 @@
       "url": "https://cloudplatform.googleblog.com/2018/07/sre-fundamentals-slis-slas-and-slos.html",
       "source": "Hacker News",
       "published_at": "2018-07-19T16:12:21Z",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Covers the fundamentals of SRE, including SLIs, SLAs, and SLOs, essential for service reliability.",
+      "tags": [
+        "SRE",
+        "Observability"
+      ],
+      "relevance_score": 0.95
     },
     {
       "id": "9ee5516a00a4a5feacf515fba9f67662",
@@ -337,9 +414,13 @@
       "url": "https://gravitational.com/blog/kubernetes-release-cycle/#",
       "source": "Hacker News",
       "published_at": "2018-02-01T19:48:19Z",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Highlights the continuous effort required to stay current with Kubernetes releases and changes.",
+      "tags": [
+        "Kubernetes",
+        "SRE",
+        "DevOps"
+      ],
+      "relevance_score": 0.8
     },
     {
       "id": "1bacfa8157b2e74a2baf4623a4bfc6dc",
@@ -357,9 +438,14 @@
       "url": "http://kubernetesbyexample.com/",
       "source": "Hacker News",
       "published_at": "2017-05-31T14:32:24Z",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "A hands-on tutorial site providing practical Kubernetes examples covering core concepts, deployments, services, and configuration for learning container orchestration.",
+      "tags": [
+        "Kubernetes",
+        "DevOps",
+        "Platform Engineering",
+        "Containers"
+      ],
+      "relevance_score": 0.8
     },
     {
       "id": "97f466c27d2c989c99b672d727e25637",
@@ -377,9 +463,13 @@
       "url": "http://jeffknupp.com/blog/2014/04/15/how-devops-is-killing-the-developer/",
       "source": "Hacker News",
       "published_at": "2014-04-15T15:25:42Z",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Early critique arguing that DevOps forces developers into operational roles, increasing burnout and diluting specialization — a precursor to modern platform engineering thinking.",
+      "tags": [
+        "DevOps",
+        "Platform Engineering",
+        "SRE"
+      ],
+      "relevance_score": 0.85
     },
     {
       "id": "707b5dd4e223974330b159bf45b2fdfd",
@@ -397,9 +487,13 @@
       "url": "https://www.nomadproject.io/docs/nomad-vs-kubernetes",
       "source": "Hacker News",
       "published_at": "2021-10-15T09:00:17Z",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Compares HashiCorp Nomad with Kubernetes, discussing trade‑offs for container orchestration.",
+      "tags": [
+        "Kubernetes",
+        "DevOps",
+        "Containers"
+      ],
+      "relevance_score": 0.8
     },
     {
       "id": "a8ad3eb9870964f16093df2f70a216a4",
@@ -407,9 +501,13 @@
       "url": "https://k8s.af",
       "source": "Hacker News",
       "published_at": "2021-02-11T19:38:06Z",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Collects real‑world Kubernetes failure cases to illustrate operational pitfalls.",
+      "tags": [
+        "Kubernetes",
+        "SRE",
+        "DevOps"
+      ],
+      "relevance_score": 0.9
     },
     {
       "id": "14a40432df5f927ca0cdf29bf85b0a58",
@@ -417,9 +515,14 @@
       "url": "https://pythonspeed.com/articles/dont-need-kubernetes/",
       "source": "Hacker News",
       "published_at": "2020-03-05T05:20:38Z",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "A critical look at Kubernetes complexity arguing that adopting it introduces eight new operational problems, suggesting simpler alternatives for many use cases.",
+      "tags": [
+        "Kubernetes",
+        "Platform Engineering",
+        "DevOps",
+        "SRE"
+      ],
+      "relevance_score": 0.85
     },
     {
       "id": "4959e94fcfc0b438547e841faf625db6",
@@ -427,9 +530,14 @@
       "url": "https://cloud.google.com/kubernetes-engine/pricing",
       "source": "Hacker News",
       "published_at": "2020-03-04T17:20:56Z",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Google announces a new cluster management fee for GKE starting June 6, changing the cost model for managed Kubernetes and affecting cloud budgeting strategies.",
+      "tags": [
+        "Kubernetes",
+        "Cloud",
+        "Platform Engineering",
+        "DevOps"
+      ],
+      "relevance_score": 0.9
     },
     {
       "id": "36ac993876cec2fa7438a27a1abca440",
@@ -437,19 +545,13 @@
       "url": "https://tuananh.net/2020/02/20/the-story-behind-my-talk-cloud-cost-optimization-at-scale/",
       "source": "Hacker News",
       "published_at": "2020-02-25T02:25:27Z",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
-    },
-    {
-      "id": "e829fcd8481fe513f0a07f951f4392e6",
-      "title": "Kubernetes v1.37: DRA Updates",
-      "url": "https://kubernetes.io/blog/2026/09/03/kubernetes-v1-37-dra-updates/",
-      "source": "Kubernetes Blog",
-      "published_at": "2026-09-03T18:30:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Shows how combining Kubernetes with spot instances cuts EC2 costs dramatically.",
+      "tags": [
+        "Kubernetes",
+        "Cloud",
+        "DevOps"
+      ],
+      "relevance_score": 0.9
     },
     {
       "id": "5fa18b6ec2b95fb1ab4ef650dee6adb0",
@@ -457,9 +559,14 @@
       "url": "https://kubernetes.io/blog/2026/09/04/kubernetes-v1-37-rootless-beta/",
       "source": "Kubernetes Blog",
       "published_at": "2026-09-04T18:30:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Kubelet rootless mode (user namespace) reaches beta, enabling stronger security isolation without privileged containers.",
+      "tags": [
+        "Kubernetes",
+        "Security",
+        "Platform Engineering",
+        "Containers"
+      ],
+      "relevance_score": 0.95
     },
     {
       "id": "48ed3dfc09edbeb032e2aaada18f2a27",
@@ -467,9 +574,15 @@
       "url": "https://kubernetes.io/blog/2026/09/08/kubernetes-v1-37-advancing-workload-aware-scheduling/",
       "source": "Kubernetes Blog",
       "published_at": "2026-09-08T18:30:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Advances workload-aware scheduling with new APIs for batch, serving, and ML workloads to optimize placement decisions.",
+      "tags": [
+        "Kubernetes",
+        "Platform Engineering",
+        "SRE",
+        "AI",
+        "MLOps"
+      ],
+      "relevance_score": 0.95
     },
     {
       "id": "62dd53fb4cd4c92f6a420cb7d10bb46a",
@@ -477,9 +590,14 @@
       "url": "https://kubernetes.io/blog/2026/09/09/kubernetes-v1-37-node-lifecycle-conditions/",
       "source": "Kubernetes Blog",
       "published_at": "2026-09-09T18:30:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "New node lifecycle conditions provide standardized signals for node health and operational state transitions.",
+      "tags": [
+        "Kubernetes",
+        "SRE",
+        "Platform Engineering",
+        "Observability"
+      ],
+      "relevance_score": 0.9
     },
     {
       "id": "00566703d4f0c6723f17e351aa41d95f",
@@ -487,9 +605,14 @@
       "url": "https://kubernetes.io/blog/2026/09/10/kubernetes-v1-37-scheduler-preemption-for-in-place-pod-resize-alpha/",
       "source": "Kubernetes Blog",
       "published_at": "2026-09-10T18:30:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Introduces alpha scheduler preemption support for in-place pod resize, allowing resource adjustments without pod eviction.",
+      "tags": [
+        "Kubernetes",
+        "Platform Engineering",
+        "SRE",
+        "Cloud"
+      ],
+      "relevance_score": 0.9
     },
     {
       "id": "df531ad9514f7573636e2fb866cff0c7",
@@ -497,9 +620,14 @@
       "url": "https://kubernetes.io/blog/2026/09/11/kubernetes-v1-37-native-histograms-beta/",
       "source": "Kubernetes Blog",
       "published_at": "2026-09-11T18:30:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Native histograms for Prometheus metrics graduate to beta, enabling high-resolution bucket distributions without client-side aggregation.",
+      "tags": [
+        "Kubernetes",
+        "Observability",
+        "SRE",
+        "Platform Engineering"
+      ],
+      "relevance_score": 0.95
     },
     {
       "id": "9953a0636092a294d432449d2cf43822",
@@ -507,9 +635,14 @@
       "url": "https://kubernetes.io/blog/2026/09/14/kubernetes-v1-37-memory-qos-graduates-to-beta/",
       "source": "Kubernetes Blog",
       "published_at": "2026-09-14T18:30:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Memory QoS graduates to beta in Kubernetes v1.37, improving workload isolation and resource management guarantees.",
+      "tags": [
+        "Kubernetes",
+        "SRE",
+        "Platform Engineering",
+        "Cloud"
+      ],
+      "relevance_score": 0.95
     },
     {
       "id": "68be668e4776344e153f852adfaccd69",
@@ -517,9 +650,14 @@
       "url": "https://kubernetes.io/blog/2026/09/14/csi-changed-block-tracking-beta/",
       "source": "Kubernetes Blog",
       "published_at": "2026-09-14T18:30:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Details beta changes to the CSI Changed Block Tracking API for efficient incremental backups and replication in Kubernetes.",
+      "tags": [
+        "Kubernetes",
+        "DevOps",
+        "Platform Engineering",
+        "Cloud"
+      ],
+      "relevance_score": 0.95
     },
     {
       "id": "d7f7b3f1eb047fba99843f31e8747657",
@@ -527,9 +665,13 @@
       "url": "https://kubernetes.io/blog/2026/09/15/kubernetes-v1-37-pod-level-resource-managers-beta/",
       "source": "Kubernetes Blog",
       "published_at": "2026-09-15T18:30:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Covers the beta graduation of pod-level resource managers enabling fine-grained CPU, device, and memory allocation per pod.",
+      "tags": [
+        "Kubernetes",
+        "SRE",
+        "Platform Engineering"
+      ],
+      "relevance_score": 0.89
     },
     {
       "id": "2167fc2a2982cbeb4912b08165ef425a",
@@ -537,9 +679,13 @@
       "url": "https://kubernetes.io/blog/2026/09/16/kubernetes-v1-37-hardening-container-storage/",
       "source": "Kubernetes Blog",
       "published_at": "2026-09-16T18:30:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Describes new bind mount options and EmptyDir permission hardening in Kubernetes v1.37 to improve container storage security.",
+      "tags": [
+        "Kubernetes",
+        "Security",
+        "Containers"
+      ],
+      "relevance_score": 0.86
     },
     {
       "id": "d74aad16db7730b705c14991e41fa9c8",
@@ -547,9 +693,12 @@
       "url": "https://kubernetes.io/blog/2026/09/21/kubernetes-v1-37-pvc-last-used-time/",
       "source": "Kubernetes Blog",
       "published_at": "2026-09-21T18:30:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Announces beta support for tracking last-used timestamps on PersistentVolumeClaims to identify unused storage and optimize costs.",
+      "tags": [
+        "Kubernetes",
+        "Observability"
+      ],
+      "relevance_score": 0.83
     },
     {
       "id": "880c435a971362fc6713192023c77d3b",
@@ -557,19 +706,13 @@
       "url": "https://kubernetes.io/blog/2026/10/05/scaling-kubernetes-workloads-with-node-swap/",
       "source": "Kubernetes Blog",
       "published_at": "2026-10-05T18:00:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
-    },
-    {
-      "id": "d9a96b52245d1d296af632a4d15a62c2",
-      "title": "Restart EC2 and on-premises fleets faster with AWS CodeDeploy RESTART deployment mode",
-      "url": "https://aws.amazon.com/blogs/devops/restart-ec2-and-on-premises-fleets-faster-with-aws-codedeploy-restart-deployment-mode/",
-      "source": "AWS Blog",
-      "published_at": "2026-10-05T15:46:02+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Explains how to leverage node swap space to scale Kubernetes workloads beyond physical memory limits with proper configuration.",
+      "tags": [
+        "Kubernetes",
+        "SRE",
+        "Cloud"
+      ],
+      "relevance_score": 0.87
     },
     {
       "id": "a91eca1825892d99c660e8c57898ae87",
@@ -577,9 +720,13 @@
       "url": "https://kubernetes.io/blog/2026/10/06/kubernetes-cgroups-v2-shift/",
       "source": "Kubernetes Blog",
       "published_at": "2026-10-06T18:00:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Details the migration to cgroup v2 in Kubernetes, explaining implications for resource management, container runtimes, and node configuration.",
+      "tags": [
+        "Kubernetes",
+        "Containers",
+        "Cloud"
+      ],
+      "relevance_score": 0.85
     },
     {
       "id": "cabdd52422db184bf595134ea4753dbd",
@@ -587,9 +734,13 @@
       "url": "https://kubernetes.io/blog/2026/10/14/tracing-kueue-admission-with-headlamp/",
       "source": "Kubernetes Blog",
       "published_at": "2026-10-14T18:35:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Shows how to trace Kueue job admission decisions using Headlamp UI to debug why Kubernetes Jobs remain in Pending state.",
+      "tags": [
+        "Kubernetes",
+        "Observability",
+        "Platform Engineering"
+      ],
+      "relevance_score": 0.9
     },
     {
       "id": "3a648f88ee5e1b3644d3e069049110e6",
@@ -612,24 +763,18 @@
       "relevance_score": 0.0
     },
     {
-      "id": "ce7d44077d4837d25c42e9ba66bfad70",
-      "title": "Introducing Agentic Autofix for code and dependencies",
-      "url": "https://devblogs.microsoft.com/devops/introducing-agentic-autofix-for-code-and-dependencies/",
-      "source": "Azure DevOps Blog",
-      "published_at": "2026-10-21T15:06:27+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
-    },
-    {
       "id": "09a1873dbe2f2f803f27bc3e73c08a75",
       "title": "We're Leaving Kubernetes",
       "url": "https://www.gitpod.io/blog/we-are-leaving-kubernetes",
       "source": "Hacker News",
       "published_at": "2024-11-04T14:41:28Z",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Describes a team's decision to abandon Kubernetes and the reasons behind it.",
+      "tags": [
+        "Kubernetes",
+        "DevOps",
+        "Cloud"
+      ],
+      "relevance_score": 0.85
     },
     {
       "id": "19aeb67831474daa7428fc00d7cb2228",
@@ -637,9 +782,12 @@
       "url": "https://www.jeremybrown.tech/8-kubernetes-is-a-red-flag-signalling-premature-optimisation/",
       "source": "Hacker News",
       "published_at": "2022-07-04T07:27:03Z",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Argues that over‑engineering with Kubernetes can signal premature optimisation in projects.",
+      "tags": [
+        "DevOps",
+        "Kubernetes"
+      ],
+      "relevance_score": 0.7
     },
     {
       "id": "148a79656fae599d7483fcfd4ba17c0b",
@@ -647,9 +795,15 @@
       "url": "https://media.defense.gov/2021/Aug/03/2002820425/-1/-1/1/CTR_KUBERNETES%20HARDENING%20GUIDANCE.PDF",
       "source": "Hacker News",
       "published_at": "2021-08-03T15:55:43Z",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "The NSA releases official Kubernetes hardening guidance covering pod security, network policies, RBAC, and supply chain security for secure cluster deployments.",
+      "tags": [
+        "Security",
+        "Kubernetes",
+        "DevOps",
+        "SRE",
+        "Platform Engineering"
+      ],
+      "relevance_score": 0.95
     },
     {
       "id": "b6dc0ea92ae50b448c0061e77cfc9c75",
@@ -657,9 +811,14 @@
       "url": "http://www.oilshell.org/blog/2021/07/blog-backlog-2.html",
       "source": "Hacker News",
       "published_at": "2021-07-21T08:19:17Z",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "An opinion piece comparing Kubernetes to Multics as an overly complex system that may eventually be replaced by simpler, more focused platform abstractions.",
+      "tags": [
+        "Kubernetes",
+        "Platform Engineering",
+        "DevOps",
+        "Cloud"
+      ],
+      "relevance_score": 0.8
     },
     {
       "id": "55392c48bc721e8dec69c72938cb5c8b",
@@ -667,9 +826,15 @@
       "url": "https://www.theregister.com/2021/02/25/google_kubernetes_autopilot/",
       "source": "Hacker News",
       "published_at": "2021-02-26T04:50:43Z",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Google acknowledges Kubernetes complexity with the launch of GKE Autopilot, a fully managed mode that abstracts cluster operations to reduce operational burden.",
+      "tags": [
+        "Kubernetes",
+        "Cloud",
+        "DevOps",
+        "Platform Engineering",
+        "SRE"
+      ],
+      "relevance_score": 0.9
     },
     {
       "id": "c7f0873a3298282e5b31013e88306978",
@@ -677,9 +842,15 @@
       "url": "https://blog.coinbase.com/container-technologies-at-coinbase-d4ae118dcb6c",
       "source": "Hacker News",
       "published_at": "2020-06-08T19:50:46Z",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Coinbase explains their container strategy and why they chose not to adopt Kubernetes, opting for simpler orchestration solutions that better fit their security and operational requirements.",
+      "tags": [
+        "Containers",
+        "Kubernetes",
+        "Platform Engineering",
+        "DevOps",
+        "Security"
+      ],
+      "relevance_score": 0.9
     },
     {
       "id": "954558d1b435ef89524578ffaee24112",
@@ -687,9 +858,14 @@
       "url": "https://stackoverflow.blog/2020/05/29/why-kubernetes-getting-so-popular/",
       "source": "Hacker News",
       "published_at": "2020-05-29T19:25:40Z",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Stack Overflow explores the reasons behind Kubernetes' widespread adoption, including its ecosystem, cloud provider support, and role as a standard platform abstraction layer.",
+      "tags": [
+        "Kubernetes",
+        "DevOps",
+        "Platform Engineering",
+        "Cloud"
+      ],
+      "relevance_score": 0.85
     },
     {
       "id": "ca5548065aa9b25d7ca1ef8ead49797a",
@@ -697,9 +873,13 @@
       "url": "https://github.com/eon01/kubernetes-workshop",
       "source": "Hacker News",
       "published_at": "2019-09-19T22:04:14Z",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Provides a beginner‑friendly Kubernetes overview beyond core concepts.",
+      "tags": [
+        "Kubernetes",
+        "DevOps",
+        "Containers"
+      ],
+      "relevance_score": 0.8
     },
     {
       "id": "c2ef472f3413bf4f8566dddcc9805887",
@@ -707,9 +887,15 @@
       "url": "https://status.cloud.google.com/incident/container-engine/18005",
       "source": "Hacker News",
       "published_at": "2018-11-11T20:47:57Z",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Google Kubernetes Engine experienced a third consecutive day of service disruption, impacting production workloads and highlighting reliability challenges in managed Kubernetes services.",
+      "tags": [
+        "Kubernetes",
+        "Cloud",
+        "SRE",
+        "DevOps",
+        "Platform Engineering"
+      ],
+      "relevance_score": 0.95
     },
     {
       "id": "a2ba6cc16df7d0e8322688c4da3cc398",
@@ -717,9 +903,14 @@
       "url": "http://www.doxsey.net/blog/kubernetes--the-surprisingly-affordable-platform-for-personal-projects",
       "source": "Hacker News",
       "published_at": "2018-10-01T11:30:12Z",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "An analysis showing Kubernetes can be cost-effective for personal projects when using spot instances and efficient resource packing, challenging the perception that it's only for enterprises.",
+      "tags": [
+        "Kubernetes",
+        "Cloud",
+        "DevOps",
+        "Platform Engineering"
+      ],
+      "relevance_score": 0.75
     },
     {
       "id": "6c68e01cfb8ea593905dd7165625be21",
@@ -737,9 +928,12 @@
       "url": "https://devblogs.microsoft.com/devops/php2shell-and-azure-devops-what-to-check/",
       "source": "Azure DevOps Blog",
       "published_at": "2026-10-26T13:00:38+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Checklist for assessing PHP2Shell impact on Azure DevOps environments and applying necessary mitigations.",
+      "tags": [
+        "Security",
+        "DevOps"
+      ],
+      "relevance_score": 0.8
     },
     {
       "id": "66361e6bfba754744c2891deb08ba52a",
@@ -747,9 +941,11 @@
       "url": "https://devblogs.microsoft.com/devops/azure-devops-server-rc-26h2-is-now-available/",
       "source": "Azure DevOps Blog",
       "published_at": "2026-10-27T20:31:59+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Azure DevOps Server RC 26H2 is now generally available, delivering the latest release candidate updates.",
+      "tags": [
+        "DevOps"
+      ],
+      "relevance_score": 0.85
     },
     {
       "id": "f359bb1aa91ef4415dad51da645502f1",
@@ -757,9 +953,12 @@
       "url": "https://newsletter.signoz.io/p/ai-isnt-replacing-sres-its-deskilling",
       "source": "Hacker News",
       "published_at": "2026-10-30T15:52:18Z",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "AI is not replacing SREs but is causing deskilling, reducing the depth of operational expertise.",
+      "tags": [
+        "AI",
+        "SRE"
+      ],
+      "relevance_score": 0.8
     },
     {
       "id": "96d25bdc7a202aef4281e15c25cd0bf9",
@@ -767,9 +966,15 @@
       "url": "https://www.hashicorp.com/blog/introducing-terraform-developer-portal",
       "source": "HashiCorp Blog",
       "published_at": "2026-10-27T13:00:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Launches Terraform Developer Portal in public preview to enable self-service infrastructure provisioning for development teams.",
+      "tags": [
+        "Terraform",
+        "Platform Engineering",
+        "DevOps",
+        "Cloud",
+        "CI/CD"
+      ],
+      "relevance_score": 0.9
     },
     {
       "id": "15a886034b0b883cec52228643fd3a46",
@@ -777,29 +982,16 @@
       "url": "https://www.hashicorp.com/blog/terraform-advances-infrastructure-lifecycle-management-for-the-agentic-era",
       "source": "HashiCorp Blog",
       "published_at": "2026-10-27T01:08:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
-    },
-    {
-      "id": "c2efda4b194705174d974e8ef9041120",
-      "title": "Strengthen security for agentic AI with new Vault, Verify, Boundary, and Secure Hub capabilities",
-      "url": "https://www.hashicorp.com/blog/strengthen-security-for-agentic-ai-with-new-vault-verify-boundary-and-secure-hub",
-      "source": "HashiCorp Blog",
-      "published_at": "2026-10-26T05:11:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
-    },
-    {
-      "id": "d238cb0ca1013af3c654d1e85f2e452b",
-      "title": "Bring cloud cost insights to Terraform with IBM Cloudability",
-      "url": "https://www.hashicorp.com/blog/bring-cloud-cost-insights-to-terraform-with-ibm-cloudability",
-      "source": "HashiCorp Blog",
-      "published_at": "2026-10-22T17:00:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Details Terraform enhancements for managing infrastructure lifecycle in the era of AI agents and autonomous systems.",
+      "tags": [
+        "Terraform",
+        "AI",
+        "Cloud",
+        "DevOps",
+        "Platform Engineering",
+        "LLMOps"
+      ],
+      "relevance_score": 0.88
     },
     {
       "id": "073fcf1231adda2f642808b72ef358cd",
@@ -807,9 +999,12 @@
       "url": "https://devblogs.microsoft.com/devops/october-2026-node-js-vulnerabilities-azure-devops-security-guidance/",
       "source": "Azure DevOps Blog",
       "published_at": "2026-11-05T15:39:16+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Security guidance addresses Node.js vulnerabilities slated for October 2026, recommending Azure DevOps mitigation steps.",
+      "tags": [
+        "Security",
+        "DevOps"
+      ],
+      "relevance_score": 0.8
     },
     {
       "id": "801e1d40a791f9a5bbc100c2c823a4ec",
@@ -817,9 +1012,14 @@
       "url": "https://www.docker.com/blog/docker-sandboxes-vs-containers/",
       "source": "Docker Blog",
       "published_at": "2026-11-06T03:17:04+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Comparison of Docker Sandboxes versus traditional containers for isolating AI agents, highlighting security boundaries and use-case fit.",
+      "tags": [
+        "AI",
+        "Containers",
+        "Platform Engineering",
+        "Security"
+      ],
+      "relevance_score": 0.9
     },
     {
       "id": "f81ff55266969a216167fb3ed09be578",
@@ -857,9 +1057,11 @@
       "url": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/",
       "source": "Google AI Blog",
       "published_at": "2026-11-10T19:00:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "New Gemini Intelligence features roll out to more Android devices, a consumer product update with minimal DevOps relevance.",
+      "tags": [
+        "AI"
+      ],
+      "relevance_score": 0.1
     },
     {
       "id": "bf926c244216ecf03c204c1dd3148a7c",
@@ -867,9 +1069,16 @@
       "url": "https://www.hashicorp.com/blog/from-insight-to-action-improving-infrastructure-risk-posture-with-terraform-and-c",
       "source": "HashiCorp Blog",
       "published_at": "2026-11-10T17:00:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Describes using Terraform and HashiCorp Concert to automate infrastructure risk assessment and remediation across cloud environments.",
+      "tags": [
+        "Terraform",
+        "Security",
+        "Cloud",
+        "DevOps",
+        "Platform Engineering",
+        "SRE"
+      ],
+      "relevance_score": 0.9
     },
     {
       "id": "b23441ae32d4021122f20b672100e445",
@@ -877,9 +1086,17 @@
       "url": "https://www.hashicorp.com/blog/consul-210-advancing-secure-resilient-connectivity-for-modern-and-agentic-applica",
       "source": "HashiCorp Blog",
       "published_at": "2026-11-06T08:00:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Announces Consul 2.1.0 with enhanced service mesh capabilities for secure, resilient connectivity in modern and AI-driven applications.",
+      "tags": [
+        "Service Mesh",
+        "Security",
+        "Kubernetes",
+        "Cloud",
+        "DevOps",
+        "Platform Engineering",
+        "AI"
+      ],
+      "relevance_score": 0.88
     },
     {
       "id": "4b6e07c70d4a355272a432b02122d633",
@@ -887,9 +1104,15 @@
       "url": "https://www.hashicorp.com/blog/migrate-sentinel-and-opa-policies-to-terraform-policy-faster",
       "source": "HashiCorp Blog",
       "published_at": "2026-11-05T17:00:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Introduces a migration tool to convert Sentinel and OPA policies into Terraform policy language for unified governance.",
+      "tags": [
+        "Terraform",
+        "Security",
+        "DevOps",
+        "Platform Engineering",
+        "Cloud"
+      ],
+      "relevance_score": 0.85
     },
     {
       "id": "db88e937c8efb8e5284820f6b649a824",
@@ -897,9 +1120,12 @@
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
       "source": "Google AI Blog",
       "published_at": "2026-11-11T18:00:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Google releases Gemini Decisions API for fast, calibrated multimodal decisions, relevant to LLMOps and AI application development.",
+      "tags": [
+        "AI",
+        "LLMOps"
+      ],
+      "relevance_score": 0.45
     },
     {
       "id": "6485d7838f52eb8a395aaf1baafd0fa8",
@@ -907,9 +1133,11 @@
       "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
       "source": "Google AI Blog",
       "published_at": "2026-11-12T18:00:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Google announces Gemini 4 Hydrogen integration into Search, a consumer-facing AI product update with limited infrastructure relevance.",
+      "tags": [
+        "AI"
+      ],
+      "relevance_score": 0.15
     },
     {
       "id": "e304a9c23ceb9945c2ccf40cac72ae8e",
@@ -947,9 +1175,14 @@
       "url": "https://www.docker.com/blog/docker-sandboxes-firecrawl-web-access/",
       "source": "Docker Blog",
       "published_at": "2026-11-16T14:00:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Docker Sandboxes integrate with Firecrawl to give AI agents controlled, sandboxed web access, enabling safe browsing and data retrieval.",
+      "tags": [
+        "AI",
+        "Containers",
+        "Security",
+        "DevOps"
+      ],
+      "relevance_score": 0.9
     },
     {
       "id": "b57481b22aa10b722cf8624d40902a3f",
@@ -967,9 +1200,12 @@
       "url": "https://devblogs.microsoft.com/devops/azure-devops-and-github-start-your-agentic-journey-where-you-are/",
       "source": "Azure DevOps Blog",
       "published_at": "2026-11-17T20:17:28+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "A guide helps teams start an agentic workflow using Azure DevOps and GitHub together, leveraging AI features.",
+      "tags": [
+        "AI",
+        "DevOps"
+      ],
+      "relevance_score": 0.85
     },
     {
       "id": "8ace80d81253e7ec432a24617a7d7257",
@@ -1007,9 +1243,11 @@
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
       "source": "Google AI Blog",
       "published_at": "2026-11-17T17:00:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Shows how to leverage Gemini for various tasks with new free features and workflows.",
+      "tags": [
+        "AI"
+      ],
+      "relevance_score": 0.6
     },
     {
       "id": "f3a68327aaa1bddcf8949dd0bb481de5",
@@ -1027,9 +1265,11 @@
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
       "source": "Google AI Blog",
       "published_at": "2026-11-18T17:00:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Gemini app now runs on low‑memory Android devices, expanding accessibility.",
+      "tags": [
+        "AI"
+      ],
+      "relevance_score": 0.55
     },
     {
       "id": "ca8a5834067c304844c0f253c06ada29",
@@ -1037,9 +1277,14 @@
       "url": "https://www.docker.com/blog/agentic-ai-security-docker-governance/",
       "source": "Docker Blog",
       "published_at": "2026-11-18T14:00:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Docker launches AI Governance to secure agentic AI workflows, providing policy enforcement, audit trails, and runtime protection for autonomous agents.",
+      "tags": [
+        "AI",
+        "LLMOps",
+        "Security",
+        "Platform Engineering"
+      ],
+      "relevance_score": 0.95
     },
     {
       "id": "f965a64e8be174f86991b89e0aaaeb6b",
@@ -1067,9 +1312,11 @@
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
       "source": "Google AI Blog",
       "published_at": "2026-11-19T18:00:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Introduces tool retrieval in Gemini API, allowing agents to call external tools during interactions.",
+      "tags": [
+        "AI"
+      ],
+      "relevance_score": 0.65
     },
     {
       "id": "33485dc830c5072cfb7340d07052704e",
@@ -1077,9 +1324,12 @@
       "url": "https://devblogs.microsoft.com/devops/azure-devops-integration-with-the-github-copilot-app-public-preview/",
       "source": "Azure DevOps Blog",
       "published_at": "2026-11-19T17:39:09+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Azure DevOps can now integrate with the GitHub Copilot app in preview, bringing AI code suggestions into pipelines.",
+      "tags": [
+        "AI",
+        "DevOps"
+      ],
+      "relevance_score": 0.85
     },
     {
       "id": "44cb540628eeed1e418a282857039d61",
@@ -1087,9 +1337,14 @@
       "url": "https://www.docker.com/blog/docker-patches-java4shell-and-the-nginx-http-2-with-docker-hardened-images/",
       "source": "Docker Blog",
       "published_at": "2026-11-19T17:38:08+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Docker releases hardened images patching critical vulnerabilities in Java (Java4Shell) and NGINX HTTP/2, emphasizing supply chain security.",
+      "tags": [
+        "Security",
+        "Containers",
+        "DevOps",
+        "Cloud"
+      ],
+      "relevance_score": 0.9
     },
     {
       "id": "f0a2609d9b70f886ec68f3ddf3157b65",
@@ -1097,9 +1352,14 @@
       "url": "https://www.docker.com/blog/meet-the-new-docker-built-to-run-on-trust/",
       "source": "Docker Blog",
       "published_at": "2026-11-19T17:00:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Docker introduces a rebranded platform centered on trust, featuring enhanced security, compliance, and enterprise-grade container management capabilities.",
+      "tags": [
+        "Security",
+        "Containers",
+        "DevOps",
+        "Platform Engineering"
+      ],
+      "relevance_score": 0.85
     },
     {
       "id": "7cb488a2086c64efacd117aa6b894361",
@@ -1107,9 +1367,12 @@
       "url": "https://aws.amazon.com/blogs/devops/announcing-custom-execution-roles-for-aws-cloudformation-stacksets/",
       "source": "AWS Blog",
       "published_at": "2026-11-20T00:46:23+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Announces new custom execution roles for AWS CloudFormation StackSets to refine permission control.",
+      "tags": [
+        "Cloud",
+        "DevOps"
+      ],
+      "relevance_score": 0.7
     },
     {
       "id": "259a9fc438e78f04ad50856c1954df21",
@@ -1147,9 +1410,12 @@
       "url": "https://devblogs.microsoft.com/devops/copilot-code-reviews-for-azure-repos-is-generally-available/",
       "source": "Azure DevOps Blog",
       "published_at": "2026-11-20T18:41:47+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Copilot Code Reviews for Azure Repos is generally available, enabling AI‑assisted pull request feedback.",
+      "tags": [
+        "AI",
+        "DevOps"
+      ],
+      "relevance_score": 0.9
     },
     {
       "id": "e95c532dfec86268527ac674a9773d18",
@@ -1157,9 +1423,16 @@
       "url": "https://github.com/open-telemetry/opentelemetry-collector/releases/tag/v0.166.0",
       "source": "GitHub Releases (open-telemetry)",
       "published_at": "2026-11-23T22:26:33+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "OpenTelemetry Collector v0.166.0 (v1.72.0) updates the vendor-neutral telemetry pipeline with new receivers, processors, and exporters.",
+      "tags": [
+        "Observability",
+        "DevOps",
+        "SRE",
+        "Cloud",
+        "Platform Engineering",
+        "Kubernetes"
+      ],
+      "relevance_score": 0.9
     },
     {
       "id": "cd3b73bf74f29b1be70ea31d99c3d86e",
@@ -1167,9 +1440,14 @@
       "url": "https://github.com/open-telemetry/opentelemetry-collector/releases/tag/service%2Fhostcapabilities%2Fv0.166.0",
       "source": "GitHub Releases (open-telemetry)",
       "published_at": "2026-11-23T22:26:12+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "OpenTelemetry Collector hostcapabilities service v0.166.0 enhances host-level metadata detection for infrastructure observability.",
+      "tags": [
+        "Observability",
+        "DevOps",
+        "Platform Engineering",
+        "Cloud"
+      ],
+      "relevance_score": 0.75
     },
     {
       "id": "f6c09e20f2e33d0d14210da6d97cd8d8",
@@ -1177,9 +1455,13 @@
       "url": "https://github.com/open-telemetry/opentelemetry-collector/releases/tag/service%2Ftelemetry%2Ftelemetrytest%2Fv0.166.0",
       "source": "GitHub Releases (open-telemetry)",
       "published_at": "2026-11-23T22:26:12+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "OpenTelemetry Collector telemetrytest service component v0.166.0 provides testing utilities for telemetry pipeline validation.",
+      "tags": [
+        "Observability",
+        "DevOps",
+        "Platform Engineering"
+      ],
+      "relevance_score": 0.75
     },
     {
       "id": "68d221bfc318c86a1110292c19e590f8",
@@ -1187,9 +1469,13 @@
       "url": "https://github.com/open-telemetry/opentelemetry-collector/releases/tag/scraper%2Fxscraper%2Fv0.166.0",
       "source": "GitHub Releases (open-telemetry)",
       "published_at": "2026-11-23T22:26:11+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "OpenTelemetry Collector xscraper component v0.166.0 improves scraping capabilities for custom metrics endpoints.",
+      "tags": [
+        "Observability",
+        "DevOps",
+        "Platform Engineering"
+      ],
+      "relevance_score": 0.75
     },
     {
       "id": "7a5ccb358b2c5601cd7be32f6eb3e601",
@@ -1197,9 +1483,13 @@
       "url": "https://devblogs.microsoft.com/devops/agentic-autofix-for-advanced-security-for-azure-devops-public-preview/",
       "source": "Azure DevOps Blog",
       "published_at": "2026-11-23T20:21:42+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "GitHub Advanced Security's agentic autofix is now in preview for Azure DevOps, automating security remediation.",
+      "tags": [
+        "AI",
+        "DevOps",
+        "Security"
+      ],
+      "relevance_score": 0.9
     },
     {
       "id": "663c51335debe263605bdd6dd3301baa",
@@ -1207,9 +1497,12 @@
       "url": "https://devblogs.microsoft.com/devops/new-guidance-to-optimize-git-performance-in-azure-repos/",
       "source": "Azure DevOps Blog",
       "published_at": "2026-11-23T18:00:44+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Guidance offers tips to speed up Git operations within Azure Repos, reducing latency and improving developer productivity.",
+      "tags": [
+        "DevOps",
+        "CI/CD"
+      ],
+      "relevance_score": 0.8
     },
     {
       "id": "34ef69ec14af5e0c5eb16cf1b22ea5a4",
@@ -1217,9 +1510,13 @@
       "url": "https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/",
       "source": "Kubernetes Blog",
       "published_at": "2026-11-23T16:00:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Previews upcoming features in Kubernetes v1.38 including enhancements to scheduling, networking, and storage for platform operators.",
+      "tags": [
+        "Kubernetes",
+        "Cloud",
+        "Platform Engineering"
+      ],
+      "relevance_score": 0.88
     },
     {
       "id": "dd3731703dd19d4cf0a42e05273101c5",
@@ -1227,9 +1524,15 @@
       "url": "https://www.hashicorp.com/blog/terraform-introduces-tfpolicy-support-for-stacks-scim-support-and-more",
       "source": "HashiCorp Blog",
       "published_at": "2026-11-23T19:00:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Terraform adds tfpolicy support for Stacks and SCIM integration, strengthening governance and identity management.",
+      "tags": [
+        "Terraform",
+        "DevOps",
+        "Platform Engineering",
+        "Security",
+        "CI/CD"
+      ],
+      "relevance_score": 0.9
     },
     {
       "id": "1cab55aec9f55a5605666b55c2679ec4",
@@ -1237,9 +1540,16 @@
       "url": "https://www.hashicorp.com/blog/building-a-secure-foundation-for-ai-on-kubernetes-with-hashicorp-vault",
       "source": "HashiCorp Blog",
       "published_at": "2026-11-18T17:00:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Explains how to secure AI workloads on Kubernetes using HashiCorp Vault for secrets management, encryption, and identity-based access.",
+      "tags": [
+        "AI",
+        "Kubernetes",
+        "Security",
+        "Cloud",
+        "DevOps",
+        "Platform Engineering"
+      ],
+      "relevance_score": 0.95
     },
     {
       "id": "9c7ff816c2ce8bf47fb03291ea9939a0",
@@ -1247,9 +1557,11 @@
       "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
       "source": "Google AI Blog",
       "published_at": "2026-11-24T16:00:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Describes Gemini's impact on a sports organization and its fan community.",
+      "tags": [
+        "AI"
+      ],
+      "relevance_score": 0.55
     },
     {
       "id": "4c322fd7ab580ba56aacf28a88bda5f7",
@@ -1257,19 +1569,15 @@
       "url": "https://www.docker.com/blog/prove-your-ai-agent-guardrails-work/",
       "source": "Docker Blog",
       "published_at": "2026-11-25T16:57:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
-    },
-    {
-      "id": "5f6e865916ce904d3cfdf91fb4bc68e5",
-      "title": "kubernetes/kubernetes: v1.37.3",
-      "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.37.3",
-      "source": "GitHub Releases (kubernetes)",
-      "published_at": "2026-11-25T14:55:41+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Docker demonstrates how to validate AI agent guardrails using their tooling, ensuring safe and compliant agent behavior in production environments.",
+      "tags": [
+        "AI",
+        "LLMOps",
+        "Security",
+        "DevOps",
+        "Platform Engineering"
+      ],
+      "relevance_score": 0.95
     },
     {
       "id": "6ad2cb0369d3aaef7698487b51cb46ab",
@@ -1277,9 +1585,15 @@
       "url": "https://www.cncf.io/blog/2026/11/30/from-runtime-alert-to-merge-request-an-ai-agent-that-mitigates-kubernetes-threats-with-falco-and-kyverno/",
       "source": "CNCF Blog",
       "published_at": "2026-11-30T21:25:45+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Demonstrates an AI agent that automatically converts Falco runtime alerts into Kyverno policy merge requests to remediate Kubernetes threats.",
+      "tags": [
+        "AI",
+        "Kubernetes",
+        "Security",
+        "Observability",
+        "DevOps"
+      ],
+      "relevance_score": 0.98
     },
     {
       "id": "0c600e4fa189ddb57b2c372518060778",
@@ -1287,29 +1601,12 @@
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
       "source": "Google AI Blog",
       "published_at": "2026-11-30T17:00:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
-    },
-    {
-      "id": "7aa7ebcf415afbb90decd3d7ea61be00",
-      "title": "AI agents write code faster than humans ever could. So why does it still take so long to ship?",
-      "url": "https://thenewstack.io/engineers-become-process-engineers/",
-      "source": "The New Stack",
-      "published_at": "2026-12-02T03:58:48+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
-    },
-    {
-      "id": "bab73306a8d0f147004695cd40129b3c",
-      "title": "ollama/ollama: v0.40.20",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc1",
-      "source": "GitHub Releases (ollama)",
-      "published_at": "2026-12-02T03:37:31+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Examines how AI agents are reshaping software engineering workflows and delivery pipelines.",
+      "tags": [
+        "AI",
+        "DevOps"
+      ],
+      "relevance_score": 0.7
     },
     {
       "id": "13e225fa4d33f53692b3fd110e83c959",
@@ -1317,78 +1614,15 @@
       "url": "https://github.com/argoproj/argo-cd/releases/tag/gitops-engine%2Fv3.6.4",
       "source": "GitHub Releases (argoproj)",
       "published_at": "2026-12-01T22:34:28+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
-    },
-    {
-      "id": "295f25371335d015e7b1de52ebaca64b",
-      "title": "Cloud SQL disaster recovery across regions: one approval, a fence, and what eight failovers taught us",
-      "url": "https://dev.to/gde/cloud-sql-disaster-recovery-across-regions-one-approval-a-fence-and-what-eight-failovers-taught-222f",
-      "source": "Dev.to",
-      "published_at": "2026-12-01T22:01:53Z",
-      "summary": "A designated DR replica, the write endpoint and a Cloud Workflow in the recovery region. An alert starts it, a person approves it, and the old primary is fenced. Measured in eight failovers and sixteen switchovers.",
+      "summary": "Argo CD gitops-engine v3.6.4 releases with bug fixes for GitOps continuous delivery on Kubernetes.",
       "tags": [
-        "googlecloud",
-        "postgres",
-        "devops",
-        "architecture"
-      ],
-      "relevance_score": 0.0
-    },
-    {
-      "id": "c73fd856a4887b1f3785847ecea9340d",
-      "title": "“There is no scalable way to find them all”: AWS Continuum wants to illuminate agent security blind spots",
-      "url": "https://thenewstack.io/aws-continuum-agent-security-blindspots/",
-      "source": "The New Stack",
-      "published_at": "2026-12-01T21:27:12+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
-    },
-    {
-      "id": "2fdf6615dd1d3bff417083eff62e7834",
-      "title": "Google tried to wall off its coding agent, Antigravity. Developers had other plans.",
-      "url": "https://thenewstack.io/google-antigravity-orchestration-terms/",
-      "source": "The New Stack",
-      "published_at": "2026-12-01T20:58:30+00:00",
-      "summary": "Google's attempt to restrict its internal coding agent Antigravity was circumvented by developers, illustrating tension between control and productivity in AI-assisted development.",
-      "tags": [
-        "AI",
+        "CI/CD",
+        "Kubernetes",
         "DevOps",
-        "Platform Engineering"
+        "Platform Engineering",
+        "GitOps"
       ],
-      "relevance_score": 0.85
-    },
-    {
-      "id": "480cfae81deb6bd4ed65b99992caa286",
-      "title": "SpaceX folds Cursor into Grok Build, touting speed and model choice. Where OpenAI fits remains unclear.",
-      "url": "https://thenewstack.io/spacex-cursor-grok-build/",
-      "source": "The New Stack",
-      "published_at": "2026-12-01T20:32:47+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
-    },
-    {
-      "id": "347685be75e3c4b0323112c4c106f9c7",
-      "title": "GitHub now has 1.4 million AGENTS.md files — and AI agents are rewriting their own rules",
-      "url": "https://thenewstack.io/agents-md-instruction-files/",
-      "source": "The New Stack",
-      "published_at": "2026-12-01T19:12:16+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
-    },
-    {
-      "id": "43e80b3a99a17467ad2f87453275b88f",
-      "title": "Bridging the hybrid gap: How Broadcom and Kubernetes are tackling workload portability",
-      "url": "https://thenewstack.io/kubernetes-workload-portability-vmware/",
-      "source": "The New Stack",
-      "published_at": "2026-12-01T18:15:52+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "relevance_score": 0.9
     },
     {
       "id": "8cd1733cd481bf6e07de7bda726513e6",
@@ -1396,19 +1630,13 @@
       "url": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/",
       "source": "Kubernetes Blog",
       "published_at": "2026-12-01T18:00:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
-    },
-    {
-      "id": "e7f56d0a56503f7e00c6e40ba56cac0f",
-      "title": "langchain-ai/langgraph: langgraph==1.2.25",
-      "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.2.25",
-      "source": "GitHub Releases (langchain-ai)",
-      "published_at": "2026-12-01T15:43:20+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Introduces Pressure Stall Information (PSI) as a superior metric for diagnosing CPU, memory, and I/O contention in Kubernetes beyond traditional utilization.",
+      "tags": [
+        "Kubernetes",
+        "Observability",
+        "SRE"
+      ],
+      "relevance_score": 0.92
     },
     {
       "id": "8abc1a77f5c198b3e44a1384e0f06e47",
@@ -1416,9 +1644,15 @@
       "url": "https://www.docker.com/blog/announcing-docker-vmm-ga/",
       "source": "Docker Blog",
       "published_at": "2026-12-01T14:07:23+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Announces general availability of Docker VMM, a lightweight virtual machine monitor for improved container isolation on macOS and Windows.",
+      "tags": [
+        "Containers",
+        "Cloud",
+        "DevOps",
+        "Platform Engineering",
+        "Security"
+      ],
+      "relevance_score": 0.8
     },
     {
       "id": "a94f22a8ba3b2ecc31b2f9069b1cd4cd",
@@ -1426,9 +1660,14 @@
       "url": "https://www.cncf.io/blog/2026/12/01/building-secure-ai-agent-infrastructure-with-openshell/",
       "source": "CNCF Blog",
       "published_at": "2026-12-01T10:00:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Explores OpenShell for building secure AI agent infrastructure, covering authentication, authorization, and audit capabilities for autonomous agents.",
+      "tags": [
+        "AI",
+        "Security",
+        "Platform Engineering",
+        "DevOps"
+      ],
+      "relevance_score": 0.95
     },
     {
       "id": "aa484a56698d0ba0a867d761ff1aa7b2",
@@ -1461,14 +1700,12 @@
       "url": "https://dev.to/devopsdaily/binary-and-bytes-explained-flip-the-bits-yourself-and-see-why-your-1-tb-disk-shows-931-gb-3log",
       "source": "Dev.to",
       "published_at": "2026-12-02T17:47:39Z",
-      "summary": "You buy a 1 TB drive, plug it into a Windows machine, and File Explorer says 931 GB. Nobody took 69...",
+      "summary": "Educational piece on binary vs decimal storage units, tangentially useful for cloud capacity planning.",
       "tags": [
-        "beginners",
-        "linux",
-        "computerscience",
-        "devops"
+        "Cloud",
+        "DevOps"
       ],
-      "relevance_score": 0.0
+      "relevance_score": 0.4
     },
     {
       "id": "a48f6f9c3b99c5a5f45a4660a066a230",
@@ -1476,9 +1713,16 @@
       "url": "https://github.com/istio/istio/releases/tag/1.32.1",
       "source": "GitHub Releases (istio)",
       "published_at": "2026-12-02T15:26:36+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Istio 1.32.1 patch release fixes security and stability issues in the popular service mesh for Kubernetes.",
+      "tags": [
+        "Service Mesh",
+        "Kubernetes",
+        "Security",
+        "Platform Engineering",
+        "Observability",
+        "DevOps"
+      ],
+      "relevance_score": 0.9
     },
     {
       "id": "a8ab894174f28f6d43e24bef1e71b009",
@@ -1506,9 +1750,15 @@
       "url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.3",
       "source": "GitHub Releases (hashicorp)",
       "published_at": "2026-12-07T14:06:57+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Terraform v1.17.3 patch release addresses bugs and improves stability for infrastructure-as-code workflows.",
+      "tags": [
+        "Terraform",
+        "DevOps",
+        "Platform Engineering",
+        "Cloud",
+        "CI/CD"
+      ],
+      "relevance_score": 0.93
     },
     {
       "id": "0ee8d6fd743d1d8d635dddea5d1fc73e",
@@ -1516,14 +1766,13 @@
       "url": "https://dev.to/aws-builders/my-read-only-ai-agent-found-3-aws-root-causes-in-seconds-then-i-learned-why-it-was-never-wrong-1odd",
       "source": "Dev.to",
       "published_at": "2026-12-02T13:12:41Z",
-      "summary": "I broke SQS, Step Functions and Lambda. A read-only AI agent named each cause in 2 to 6 seconds. Then I found my own code had told it two of them.",
+      "summary": "An AI agent quickly identified AWS root causes, demonstrating the potential and limits of read‑only AI in operations.",
       "tags": [
-        "ai",
-        "aws",
-        "devops",
-        "discuss"
+        "AI",
+        "DevOps",
+        "Cloud"
       ],
-      "relevance_score": 0.0
+      "relevance_score": 0.8
     },
     {
       "id": "39087111766e061afaebca26a99b1797",
@@ -1531,9 +1780,13 @@
       "url": "https://www.cncf.io/blog/2026/12/02/lessons-from-production-scaling-opentelemetry-and-measuring-ebpf-overhead/",
       "source": "CNCF Blog",
       "published_at": "2026-12-02T12:00:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Production lessons cover scaling OpenTelemetry and measuring eBPF overhead for efficient observability.",
+      "tags": [
+        "Observability",
+        "SRE",
+        "eBPF"
+      ],
+      "relevance_score": 0.9
     },
     {
       "id": "2b731379a0d5e3642333bc51d0bce162",
@@ -1575,9 +1828,16 @@
       "url": "https://github.com/istio/istio/releases/tag/1.32.0-rc.2",
       "source": "GitHub Releases (istio)",
       "published_at": "2026-11-06T23:31:51+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Istio 1.32.0-rc.2 release candidate introduces new traffic management and security features for the service mesh.",
+      "tags": [
+        "Service Mesh",
+        "Kubernetes",
+        "Security",
+        "Platform Engineering",
+        "Observability",
+        "DevOps"
+      ],
+      "relevance_score": 0.85
     },
     {
       "id": "d40e3e2b766c920ca5bd91f4dd3af614",
@@ -1706,14 +1966,14 @@
       "url": "https://dev.to/thegdsks/i-built-a-lightweight-coolify-style-paas-one-go-binary-200-mb-idle-no-postgres-to-babysit-5168",
       "source": "Dev.to",
       "published_at": "2026-12-03T20:09:21Z",
-      "summary": "I built a lightweight Coolify-style PaaS: one Go binary, ~200 MB idle, no Postgres to...",
+      "summary": "Showcases a lightweight self-hosted PaaS built in Go, relevant to platform engineering and container workflows.",
       "tags": [
-        "selfhosted",
-        "devops",
-        "opensource",
-        "go"
+        "Platform Engineering",
+        "DevOps",
+        "Containers",
+        "Cloud"
       ],
-      "relevance_score": 0.0
+      "relevance_score": 0.9
     },
     {
       "id": "457564d4ff03e5b1bc18f99f3395de5a",
@@ -1721,14 +1981,14 @@
       "url": "https://dev.to/ndcodes/day-98-a-route-to-a-table-and-a-requirement-that-looked-like-filler-1b5c",
       "source": "Dev.to",
       "published_at": "2026-12-03T18:00:00Z",
-      "summary": "Day 98 of DevOps, Day 48 of Azure. In both tasks, the property that decides everything lives...",
+      "summary": "Personal learning log entry about a database route and requirement, likely low relevance to core DevOps/SRE topics.",
       "tags": [
         "devops",
         "terraform",
         "azure",
         "aws"
       ],
-      "relevance_score": 0.0
+      "relevance_score": 0.3
     },
     {
       "id": "0c511ecb3b5588de94888b09ce7c3b2e",
@@ -1736,9 +1996,11 @@
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
       "source": "Google AI Blog",
       "published_at": "2026-12-03T18:00:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Adds mid‑conversation instruction support to the Gemini API for dynamic prompt handling.",
+      "tags": [
+        "AI"
+      ],
+      "relevance_score": 0.6
     },
     {
       "id": "769b09c1b4a31862fdc85405ec08df95",
@@ -1806,9 +2068,11 @@
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
       "source": "Google AI Blog",
       "published_at": "2026-12-03T14:00:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Highlights three holiday trends for Gemini and provides example prompts to try.",
+      "tags": [
+        "AI"
+      ],
+      "relevance_score": 0.5
     },
     {
       "id": "a640e4b81ab859645943c4266a509f65",
@@ -1826,14 +2090,14 @@
       "url": "https://dev.to/pierrelaurentmedori/one-claude-code-session-supervised-another-it-wouldnt-relay-my-approval-to-write-to-prod-5d6i",
       "source": "Dev.to",
       "published_at": "2026-12-03T12:55:40Z",
-      "summary": "In a status report sent on November 2, a Claude Code session wrote: \"Since it's a write to the...",
+      "summary": "Explores AI coding agent supervision and approval workflows for production deployments, highlighting LLMOps challenges.",
       "tags": [
-        "ai",
-        "agents",
-        "postgres",
-        "devops"
+        "AI",
+        "DevOps",
+        "LLMOps",
+        "Platform Engineering"
       ],
-      "relevance_score": 0.0
+      "relevance_score": 0.9
     },
     {
       "id": "ad8942a48b97f45d53f78afdd543615c",
@@ -1841,14 +2105,13 @@
       "url": "https://dev.to/alexgeorgiev17/what-this-weeks-quantum-safe-ssh-warning-means-for-my-own-servers-37h9",
       "source": "Dev.to",
       "published_at": "2026-12-03T11:00:00Z",
-      "summary": "I checked what my Ubuntu and Debian boxes actually negotiate for SSH key exchange: the newer post-quantum algorithm costs nothing extra under load, the older default one was about 10% slower on average across 24 trials, and locking in the newer one alone would shut out anything older than OpenSSH 9.9.",
+      "summary": "Analyzes quantum-safe SSH warnings and practical implications for server hardening.",
       "tags": [
-        "security",
-        "ssh",
-        "linux",
-        "devops"
+        "Security",
+        "DevOps",
+        "Cloud"
       ],
-      "relevance_score": 0.0
+      "relevance_score": 0.75
     },
     {
       "id": "0820538c2df3c493448b373881e4ab92",
@@ -1866,9 +2129,16 @@
       "url": "https://github.com/prometheus/prometheus/releases/tag/v3.13.6",
       "source": "GitHub Releases (prometheus)",
       "published_at": "2026-12-03T09:50:22+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Prometheus 3.13.6 stable release includes bug fixes and improvements for the widely-used metrics collection and querying system.",
+      "tags": [
+        "Observability",
+        "DevOps",
+        "SRE",
+        "Cloud",
+        "Kubernetes",
+        "Platform Engineering"
+      ],
+      "relevance_score": 0.95
     },
     {
       "id": "00acfb255e1fe63e58d7fa76d78d1fd1",
@@ -1901,9 +2171,16 @@
       "url": "https://github.com/prometheus/prometheus/releases/tag/v0.313.6",
       "source": "GitHub Releases (prometheus)",
       "published_at": "2026-12-03T07:47:59+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Prometheus v0.313.6 patch release addresses issues in the monitoring stack used across cloud-native environments.",
+      "tags": [
+        "Observability",
+        "DevOps",
+        "SRE",
+        "Cloud",
+        "Kubernetes",
+        "Platform Engineering"
+      ],
+      "relevance_score": 0.95
     },
     {
       "id": "d61b111e49c8ba42bb84073a70cec0be",
@@ -1911,9 +2188,15 @@
       "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0-rc.0",
       "source": "GitHub Releases (kubernetes)",
       "published_at": "2026-12-04T16:19:04+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Kubernetes v1.38.0-rc.0 release candidate signals feature freeze and stabilization for the upcoming minor version.",
+      "tags": [
+        "Kubernetes",
+        "DevOps",
+        "Platform Engineering",
+        "Containers",
+        "Cloud"
+      ],
+      "relevance_score": 0.92
     },
     {
       "id": "c89a89f9a716e8a1551d3375ba498e78",
@@ -1934,9 +2217,15 @@
       "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.39.0-alpha.0",
       "source": "GitHub Releases (kubernetes)",
       "published_at": "2026-12-04T13:48:51+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Kubernetes v1.39.0-alpha.0 marks the start of the next release cycle with early feature previews.",
+      "tags": [
+        "Kubernetes",
+        "DevOps",
+        "Platform Engineering",
+        "Containers",
+        "Cloud"
+      ],
+      "relevance_score": 0.9
     },
     {
       "id": "ace4ebb9daf719082a9e6e3874343b90",
@@ -1957,14 +2246,12 @@
       "url": "https://dev.to/dsiacci/i-let-my-coding-agents-decide-without-me-and-judged-them-afterwards-c38",
       "source": "Dev.to",
       "published_at": "2026-12-04T10:04:04Z",
-      "summary": "On a Monday evening in October, I rejected a decision one of my coding agents had taken, because I...",
+      "summary": "Experiments with autonomous AI coding agents and evaluates their decisions, touching on LLMOps.",
       "tags": [
-        "ai",
-        "agents",
-        "devops",
-        "discuss"
+        "AI",
+        "LLMOps"
       ],
-      "relevance_score": 0.0
+      "relevance_score": 0.7
     },
     {
       "id": "ffc65c4c38c9ebb416af54034bada59e",
@@ -1972,14 +2259,12 @@
       "url": "https://dev.to/alexgeorgiev17/growing-a-droplets-disk-on-digitaloceans-new-v5-plans-4da0",
       "source": "Dev.to",
       "published_at": "2026-12-04T09:17:35Z",
-      "summary": "I resized a DigitalOcean Droplet's disk under the v5 configuration family, which reached two more datacentres this week: the disk field updated within 25 seconds, but the resize action itself stayed in progress for about two minutes, and the Droplet needed a manual power-on afterwards.",
+      "summary": "Guide on resizing disk storage for DigitalOcean Droplets on new v5 plans, covering cloud infrastructure operations.",
       "tags": [
-        "digitalocean",
-        "cloud",
-        "devops",
-        "infrastructure"
+        "Cloud",
+        "DevOps"
       ],
-      "relevance_score": 0.0
+      "relevance_score": 0.85
     },
     {
       "id": "3fa33351889529004145ce1441e86f23",
@@ -2074,9 +2359,15 @@
       "url": "https://www.docker.com/blog/docker-and-the-move-to-post-quantum-cryptography/",
       "source": "Docker Blog",
       "published_at": "2026-12-04T18:07:50+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Discusses Docker's adoption of post-quantum cryptography standards to future-proof container image signing and transport security.",
+      "tags": [
+        "Security",
+        "Containers",
+        "Cloud",
+        "DevOps",
+        "Platform Engineering"
+      ],
+      "relevance_score": 0.78
     },
     {
       "id": "1613fa06c18a0aa107163225cc2e85ee",
@@ -2084,14 +2375,13 @@
       "url": "https://dev.to/joojodontoh/we-burned-through-our-ci-budget-in-four-days-so-i-moved-it-onto-a-computer-in-my-house-3jl8",
       "source": "Dev.to",
       "published_at": "2026-12-04T16:58:40Z",
-      "summary": "A small team runs out of free GitHub Actions minutes almost immediately, and instead of paying, moves its tests onto a computer it already owns, without trusting that computer an inch.",
+      "summary": "Team moves CI pipelines to self-hosted hardware after exhausting cloud CI budget, addressing cost and CI/CD strategy.",
       "tags": [
-        "devops",
-        "cicd",
-        "selfhosted",
-        "github"
+        "CI/CD",
+        "DevOps",
+        "Platform Engineering"
       ],
-      "relevance_score": 0.0
+      "relevance_score": 0.85
     },
     {
       "id": "363593d338085b4b39fdbcd7b8ab628d",
@@ -2099,14 +2389,14 @@
       "url": "https://dev.to/ndcodes/day-100-an-alarm-with-no-subscriber-and-app-gateway-built-in-seconds-4g6i",
       "source": "Dev.to",
       "published_at": "2026-12-05T10:00:00Z",
-      "summary": "Day 100 of DevOps, Day 50 of Azure. The last ones, and the two halves, say opposite things about the...",
+      "summary": "Personal milestone post (Day 100) about alarms and app gateway, low technical depth for DevOps.",
       "tags": [
         "devops",
         "terraform",
         "azure",
         "aws"
       ],
-      "relevance_score": 0.0
+      "relevance_score": 0.15
     },
     {
       "id": "ec729b78224157f2026f9cdf37286f17",
@@ -2172,14 +2462,14 @@
       "url": "https://dev.to/ndcodes/day-99-one-link-short-and-a-header-i-did-not-send-3m4k",
       "source": "Dev.to",
       "published_at": "2026-12-04T18:00:00Z",
-      "summary": "Day 99 of DevOps, Day 49 of Azure. Both tasks gave me a reading that is correct and means less than...",
+      "summary": "Personal coding challenge log (Day 99) with minimal DevOps relevance.",
       "tags": [
         "devops",
         "terraform",
         "azure",
         "aws"
       ],
-      "relevance_score": 0.0
+      "relevance_score": 0.1
     },
     {
       "id": "fd8ad08fb443de02252fcd1639223727",
@@ -2202,14 +2492,13 @@
       "url": "https://dev.to/polliog/logtide-180-our-p95-was-wrong-metrics-rebuilt-plus-mcp-for-ai-agents-2fib",
       "source": "Dev.to",
       "published_at": "2026-12-05T18:14:37Z",
-      "summary": "The 1.7.0 post ended with a list of what was next: UPS and RAID monitoring, Redfish, per-host...",
+      "summary": "Logtide 1.8.0 release fixes p95 metric calculation and adds MCP support for AI agents, relevant to observability and AI integration.",
       "tags": [
-        "opensource",
-        "devops",
-        "monitoring",
-        "mcp"
+        "Observability",
+        "AI",
+        "SRE"
       ],
-      "relevance_score": 0.0
+      "relevance_score": 0.88
     },
     {
       "id": "3f209d9202ad283f4ff5580d79929269",
@@ -2247,14 +2536,12 @@
       "url": "https://dev.to/debashish_ghosal/when-the-agent-causes-the-incident-whose-name-goes-in-the-postmortem-123k",
       "source": "Dev.to",
       "published_at": "2026-12-05T16:00:00Z",
-      "summary": "When the Agent Causes the Incident, Whose Name Goes in the Postmortem?   The agent made the...",
+      "summary": "Discusses postmortem naming conventions when an automated agent triggers an incident.",
       "tags": [
-        "discuss",
-        "ai",
-        "career",
-        "devops"
+        "SRE",
+        "DevOps"
       ],
-      "relevance_score": 0.0
+      "relevance_score": 0.7
     },
     {
       "id": "13a264e25e0147065f28beed10d805c6",
@@ -2330,14 +2617,13 @@
       "url": "https://dev.to/alexgeorgiev17/what-happens-to-mongodb-writes-when-the-primary-dies-4c9g",
       "source": "Dev.to",
       "published_at": "2026-12-05T11:00:00Z",
-      "summary": "I killed a MongoDB primary mid-write with SIGKILL and measured a write outage of roughly 10.4 seconds across three trials, while asking the same primary to step down gracefully produced no failed writes at all.",
+      "summary": "Explains MongoDB write behavior during primary failure, crucial for database reliability and SRE.",
       "tags": [
-        "mongodb",
-        "database",
-        "devops",
-        "performance"
+        "SRE",
+        "DevOps",
+        "Observability"
       ],
-      "relevance_score": 0.0
+      "relevance_score": 0.85
     },
     {
       "id": "273e4cebb48f4f564071d7f9f3978eb8",
@@ -2345,14 +2631,13 @@
       "url": "https://dev.to/alexgeorgiev17/i-swapped-nginx-for-caddy-and-lost-my-access-log-without-noticing-2d94",
       "source": "Dev.to",
       "published_at": "2026-12-06T11:00:00Z",
-      "summary": "I rewrote a working nginx reverse proxy as a Caddyfile: it got about 39% shorter, served a gzip static file at about the same speed, but silently dropped request logging and had no way to reproduce nginx's rate limiting out of the box.",
+      "summary": "Details unexpected loss of access logs when migrating from nginx to Caddy, highlighting observability gaps.",
       "tags": [
-        "nginx",
-        "caddy",
-        "devops",
-        "networking"
+        "DevOps",
+        "Observability",
+        "Containers"
       ],
-      "relevance_score": 0.0
+      "relevance_score": 0.8
     },
     {
       "id": "3516f82ba091c0a3ec7882c7aedd3aa3",
@@ -2390,14 +2675,12 @@
       "url": "https://dev.to/pierrelaurentmedori/i-suggest-we-release-was-refused-i-order-you-to-release-went-through-1m3a",
       "source": "Dev.to",
       "published_at": "2026-12-07T12:54:20Z",
-      "summary": "At 8:48 on October 14, I typed a message ending in \"I suggest we release\" into my Claude Code session...",
+      "summary": "Highlights the conflict between collaborative suggestions and authoritative orders for releasing software.",
       "tags": [
-        "ai",
-        "agents",
-        "devops",
-        "security"
+        "DevOps",
+        "SRE"
       ],
-      "relevance_score": 0.0
+      "relevance_score": 0.6
     },
     {
       "id": "c54ee68fef4440a5a6fbde54c07f3001",
@@ -2443,14 +2726,14 @@
       "url": "https://dev.to/cyclopt_dimitrisk/be-careful-is-not-a-permission-model-your-coding-agents-sandbox-is-3587",
       "source": "Dev.to",
       "published_at": "2026-12-07T08:16:46Z",
-      "summary": "Every system prompt for a coding agent I've seen has some version of the same line: \"Do not modify...",
+      "summary": "Argues that sandbox permissions are essential for AI coding agents, not just caution, relevant to AI security and LLMOps.",
       "tags": [
-        "ai",
-        "security",
-        "devops",
-        "discuss"
+        "AI",
+        "Security",
+        "LLMOps",
+        "Platform Engineering"
       ],
-      "relevance_score": 0.0
+      "relevance_score": 0.9
     },
     {
       "id": "b5583daa5edfab1ac0dbb6f7b19c8721",
@@ -2458,14 +2741,14 @@
       "url": "https://dev.to/gde/gke-across-two-regions-two-failover-layers-each-with-its-own-job-21km",
       "source": "Dev.to",
       "published_at": "2026-12-07T04:53:20Z",
-      "summary": "A multi-cluster Gateway for traffic from clients, Istio ambient multi-cluster for traffic between services. Each layer measured on its own, then together with a database failover, a zone loss and a region with no nodes.",
+      "summary": "Describes multi-region GKE failover architecture with two distinct layers for resilience.",
       "tags": [
-        "googlecloud",
-        "kubernetes",
-        "devops",
-        "architecture"
+        "Kubernetes",
+        "Cloud",
+        "SRE",
+        "Platform Engineering"
       ],
-      "relevance_score": 0.0
+      "relevance_score": 0.95
     },
     {
       "id": "4f8edc501ee8892a6cdcc77dd42602de",
@@ -2483,14 +2766,12 @@
       "url": "https://dev.to/m4rri4nne/who-tests-the-tests-building-an-open-source-test-quality-analyzer-1hm4",
       "source": "Dev.to",
       "published_at": "2026-12-07T20:52:40Z",
-      "summary": "Nowadays there are a lot of tools to help teams check the quality of the code they are building, and...",
+      "summary": "Presents an open‑source tool for analyzing test quality, helping teams ensure reliable testing practices.",
       "tags": [
-        "testing",
-        "opensource",
-        "ai",
-        "devops"
+        "DevOps",
+        "CI/CD"
       ],
-      "relevance_score": 0.0
+      "relevance_score": 0.7
     },
     {
       "id": "c02132e296b3a806e5f574f98fd312ed",
@@ -2508,14 +2789,13 @@
       "url": "https://dev.to/spboyer/pycontainer-build-v041-python-container-images-no-docker-required-18i2",
       "source": "Dev.to",
       "published_at": "2026-12-07T18:32:34Z",
-      "summary": "A year ago I wrote Building container images without Docker. The pitch was simple: point a tool at...",
+      "summary": "Introduces pycontainer-build v0.4.1 for building Python container images without Docker, a container tooling update.",
       "tags": [
-        "python",
-        "docker",
-        "devops",
-        "opensource"
+        "Containers",
+        "DevOps",
+        "CI/CD"
       ],
-      "relevance_score": 0.0
+      "relevance_score": 0.82
     },
     {
       "id": "f3b08325e06ef0d61ac9798445a5958f",
@@ -2533,14 +2813,13 @@
       "url": "https://dev.to/elliot_brenya/my-security-header-kept-disappearing-my-cdn-was-replacing-it-4e5a",
       "source": "Dev.to",
       "published_at": "2026-12-07T18:00:00Z",
-      "summary": "PHP sent a Content-Security-Policy. The browser never saw it. A two-line .htaccess workaround fixed it.",
+      "summary": "Debugging story where a CDN was stripping security headers, covering web security and CDN configuration.",
       "tags": [
-        "webdev",
-        "security",
-        "php",
-        "devops"
+        "Security",
+        "Cloud",
+        "DevOps"
       ],
-      "relevance_score": 0.0
+      "relevance_score": 0.78
     },
     {
       "id": "1411d3e76f0c225598007852d1d7a6f3",
@@ -2548,9 +2827,15 @@
       "url": "https://www.docker.com/blog/docker-sandboxes-claude-code-in-zed/",
       "source": "Docker Blog",
       "published_at": "2026-12-07T17:09:52+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Guide for integrating Docker sandboxes with Zed editor and Claude Code for AI-assisted development in isolated environments.",
+      "tags": [
+        "Containers",
+        "AI",
+        "DevOps",
+        "CI/CD",
+        "LLMOps"
+      ],
+      "relevance_score": 0.8
     },
     {
       "id": "97f8124676ff4c380a5df6b387da42c7",
@@ -2558,14 +2843,13 @@
       "url": "https://dev.to/remdore/handing-broken-kubernetes-deploys-to-an-agent-8o5",
       "source": "Dev.to",
       "published_at": "2026-12-07T09:02:35Z",
-      "summary": "I wanted to know two things about handing a broken deploy to an AI agent. How long does it take to...",
+      "summary": "Explains using an agent to handle and recover from broken Kubernetes deployments.",
       "tags": [
-        "kubernetes",
-        "ai",
-        "devops",
-        "digitalocean"
+        "Kubernetes",
+        "DevOps",
+        "Platform Engineering"
       ],
-      "relevance_score": 0.0
+      "relevance_score": 0.8
     },
     {
       "id": "38ad9ac925abfd7d1cef35e0f46bb315",
@@ -2573,14 +2857,13 @@
       "url": "https://dev.to/rukindahouse/when-a-security-update-breaks-production-ubuntu-2604-apparmor-and-container-signals-4peh",
       "source": "Dev.to",
       "published_at": "2026-12-04T15:16:38Z",
-      "summary": "Update, December 4, 2026: containerd PR #14487 was merged on November 16. The incident below...",
+      "summary": "Analyzes a production outage caused by an Ubuntu security update affecting AppArmor and container signals.",
       "tags": [
-        "devops",
-        "linux",
-        "kubernetes",
-        "security"
+        "Security",
+        "SRE",
+        "Cloud"
       ],
-      "relevance_score": 0.0
+      "relevance_score": 0.8
     },
     {
       "id": "3fbb3ca67218357ee2615316c111051c",
@@ -2588,14 +2871,13 @@
       "url": "https://dev.to/koda2026/i-let-developers-run-arbitrary-code-on-my-cloud-platform-heres-everything-that-broke-2iha",
       "source": "Dev.to",
       "published_at": "2026-12-02T11:49:31Z",
-      "summary": "I built HYNA-Stage to give developers ephemeral cloud environments in seconds. I let users run...",
+      "summary": "Reviews the failures that occurred after allowing developers to run arbitrary code on a cloud platform.",
       "tags": [
-        "buildinpublic",
-        "security",
-        "devops",
-        "webdev"
+        "Security",
+        "DevOps",
+        "Cloud"
       ],
-      "relevance_score": 0.0
+      "relevance_score": 0.8
     },
     {
       "id": "0c290b604a4faa106a28f46e441fec0b",
@@ -2603,14 +2885,12 @@
       "url": "https://dev.to/hoagminh/why-docker-silently-turns-your-missing-config-file-into-an-empty-directory-1l5g",
       "source": "Dev.to",
       "published_at": "2026-12-02T11:21:08Z",
-      "summary": "Almost everyone who runs Docker Compose has been burned by this exact sequence at least...",
+      "summary": "Describes Docker’s silent behavior of creating an empty directory when a config file is missing.",
       "tags": [
-        "docker",
-        "devops",
-        "linux",
-        "selfhosted"
+        "Containers",
+        "DevOps"
       ],
-      "relevance_score": 0.0
+      "relevance_score": 0.7
     },
     {
       "id": "2fbe6432b24c4a4173fe256457ce5844",
@@ -2618,9 +2898,14 @@
       "url": "https://thenewstack.io/influxdata-ceo-evan-kaplan-interview/",
       "source": "The New Stack",
       "published_at": "2026-12-08T17:58:11+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "InfluxDB CEO discusses moving physical AI workloads to the cloud, leveraging time-series data for real-time analytics and edge-to-cloud pipelines.",
+      "tags": [
+        "AI",
+        "Cloud",
+        "Observability",
+        "Platform Engineering"
+      ],
+      "relevance_score": 0.8
     },
     {
       "id": "0b92193a1c834d5f055067aa972e12a8",
@@ -2638,9 +2923,15 @@
       "url": "https://github.com/prometheus/prometheus/releases/tag/v3.17.0-rc.1",
       "source": "GitHub Releases (prometheus)",
       "published_at": "2026-12-08T16:29:04+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Prometheus 3.17.0-rc.1 release candidate brings metrics improvements and stability fixes for cloud-native monitoring.",
+      "tags": [
+        "Observability",
+        "SRE",
+        "Kubernetes",
+        "DevOps",
+        "Platform Engineering"
+      ],
+      "relevance_score": 0.93
     },
     {
       "id": "bf5b9302a597caea39ebb7b711c83bea",
@@ -2648,9 +2939,14 @@
       "url": "https://thenewstack.io/google-axion-cpu-agents/",
       "source": "The New Stack",
       "published_at": "2026-12-08T16:14:48+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Google Cloud and Arm benchmark Axion CPUs against GPUs for AI agent workloads, arguing many inference tasks run efficiently on custom ARM silicon.",
+      "tags": [
+        "AI",
+        "Cloud",
+        "MLOps",
+        "Platform Engineering"
+      ],
+      "relevance_score": 0.85
     },
     {
       "id": "f2b9a918cd90b7e2598adca96e4c74a2",
@@ -2658,14 +2954,14 @@
       "url": "https://dev.to/debashish_ghosal/agent-infrastructure-is-relearning-workflow-engines-the-hard-way-1hge",
       "source": "Dev.to",
       "published_at": "2026-12-08T16:00:00Z",
-      "summary": "Three infrastructure announcements landed this year that nobody connected, because each one looked...",
+      "summary": "Discusses how AI agent infrastructure is rediscovering workflow engine patterns, touching on platform engineering and LLMOps.",
       "tags": [
-        "discuss",
-        "ai",
-        "agents",
-        "devops"
+        "AI",
+        "Platform Engineering",
+        "LLMOps",
+        "DevOps"
       ],
-      "relevance_score": 0.0
+      "relevance_score": 0.87
     },
     {
       "id": "797d807915291500b37b110102564adf",
@@ -2702,10 +2998,16 @@
       "title": "grafana/grafana: 13.4.0",
       "url": "https://github.com/grafana/grafana/releases/tag/v13.4.0",
       "source": "GitHub Releases (grafana)",
-      "published_at": "2026-12-08T15:35:08+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "published_at": "2026-12-08T20:05:17+00:00",
+      "summary": "Grafana 13.4.0 adds new visualization features, performance improvements, and plugin updates for observability stacks.",
+      "tags": [
+        "Observability",
+        "DevOps",
+        "SRE",
+        "Platform Engineering",
+        "Kubernetes"
+      ],
+      "relevance_score": 0.94
     },
     {
       "id": "6e48e9b02f15150c0921f7f8df72bcf6",
@@ -2723,9 +3025,16 @@
       "url": "https://github.com/prometheus/prometheus/releases/tag/v0.317.0-rc.1",
       "source": "GitHub Releases (prometheus)",
       "published_at": "2026-12-08T14:35:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Prometheus v0.317.0-rc.1 release candidate brings new features and fixes to the leading open-source monitoring and alerting toolkit.",
+      "tags": [
+        "Observability",
+        "DevOps",
+        "SRE",
+        "Cloud",
+        "Kubernetes",
+        "Platform Engineering"
+      ],
+      "relevance_score": 0.95
     },
     {
       "id": "dd6b1c59f2dc587c338c29e1a52e33fe",
@@ -2743,9 +3052,15 @@
       "url": "https://www.docker.com/blog/docker-sandboxes-aider/",
       "source": "Docker Blog",
       "published_at": "2026-12-08T14:00:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Tutorial on using Docker sandboxes with Aider, an AI pair programmer, for safe code generation and execution.",
+      "tags": [
+        "Containers",
+        "AI",
+        "DevOps",
+        "CI/CD",
+        "LLMOps"
+      ],
+      "relevance_score": 0.82
     },
     {
       "id": "19c4af71707f24299e0daf14ad81b22e",
@@ -2763,9 +3078,12 @@
       "url": "https://github.com/apache/airflow/releases/tag/task-sdk%2F1.4.1rc2",
       "source": "GitHub Releases (apache)",
       "published_at": "2026-12-08T11:05:18+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
+      "summary": "Apache Airflow task-sdk 1.4.1rc2 release, a Python SDK for building custom operators.",
+      "tags": [
+        "DevOps",
+        "Platform Engineering"
+      ],
+      "relevance_score": 0.7
     },
     {
       "id": "acef9d1828fd120e832be1d553848058",
@@ -2793,14 +3111,12 @@
       "url": "https://dev.to/alexgeorgiev17/what-a-digitalocean-droplets-shutdown-action-actually-does-1e00",
       "source": "Dev.to",
       "published_at": "2026-12-08T07:31:24Z",
-      "summary": "I asked a fresh DigitalOcean Droplet to shut down gracefully and watched the action sit at in-progress for over 150 seconds, while a hard power-off on an identical Droplet finished in 4.",
+      "summary": "Explains DigitalOcean Droplet shutdown behavior, relevant for cloud instance lifecycle management.",
       "tags": [
-        "digitalocean",
-        "cloud",
-        "devops",
-        "infrastructure"
+        "Cloud",
+        "DevOps"
       ],
-      "relevance_score": 0.0
+      "relevance_score": 0.85
     },
     {
       "id": "31021678f8b848970a13016e5011a204",
@@ -2818,14 +3134,237 @@
       "url": "https://dev.to/aws-builders/i-killed-a-server-at-207-pm-on-a-tuesday-on-purpose-chaos-engineering-the-netflix-way-with-aws-2ham",
       "source": "Dev.to",
       "published_at": "2026-12-05T23:55:08Z",
-      "summary": "\"Netflix invented chaos engineering by murdering production servers. Here's the same discipline on...",
+      "summary": "Shows how to intentionally kill a server using AWS Fault Injection Simulator for chaos testing.",
       "tags": [
-        "aws",
-        "devops",
-        "infrastructure",
-        "sre"
+        "DevOps",
+        "SRE",
+        "Cloud"
       ],
+      "relevance_score": 0.8
+    },
+    {
+      "id": "53ab2668d0dce367b30db470fdf6591c",
+      "title": "Terraform Enterprise 2.1: Advancing governance, automation, and infrastructure operations",
+      "url": "https://www.hashicorp.com/blog/terraform-enterprise-21-advancing-governance-automation-and-infrastructure-operat",
+      "source": "HashiCorp Blog",
+      "published_at": "2026-12-11T14:00:00+00:00",
+      "summary": "Terraform Enterprise 2.1 adds governance, automation, and operational enhancements for infrastructure management at scale.",
+      "tags": [
+        "Terraform",
+        "DevOps",
+        "Platform Engineering",
+        "Cloud",
+        "Security"
+      ],
+      "relevance_score": 0.9
+    },
+    {
+      "id": "56d5b9a60f5930d3fc84067c86c38d46",
+      "title": "langchain-ai/langchain: langchain==1.5.3",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3",
+      "source": "GitHub Releases (langchain-ai)",
+      "published_at": "2026-12-09T02:16:00+00:00",
+      "summary": "",
+      "tags": [],
       "relevance_score": 0.0
+    },
+    {
+      "id": "23b59029fdfc6c1200e18d7d0926d0c4",
+      "title": "December patches for Azure DevOps Server",
+      "url": "https://devblogs.microsoft.com/devops/december-patches-for-azure-devops-server-4/",
+      "source": "Azure DevOps Blog",
+      "published_at": "2026-12-09T01:09:05+00:00",
+      "summary": "Microsoft released December patches for Azure DevOps Server, addressing security issues and improving stability.",
+      "tags": [
+        "DevOps",
+        "Security"
+      ],
+      "relevance_score": 0.8
+    },
+    {
+      "id": "0b2a9d915244a41326ad2cec497b53f7",
+      "title": "kubernetes/kubernetes: v1.37.4",
+      "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.37.4",
+      "source": "GitHub Releases (kubernetes)",
+      "published_at": "2026-12-09T00:34:31+00:00",
+      "summary": "Kubernetes v1.37.4 patch release with bug fixes and security updates for production clusters.",
+      "tags": [
+        "Kubernetes",
+        "DevOps",
+        "Platform Engineering",
+        "Containers",
+        "Cloud"
+      ],
+      "relevance_score": 0.95
+    },
+    {
+      "id": "0146237ae197a23e984ca6ab8b2d3b89",
+      "title": "Git push deploys with a dashboard, rollback and health checks, for your own server",
+      "url": "https://dev.to/thegdsks/git-push-deploys-with-a-dashboard-rollback-and-health-checks-for-your-own-server-mjh",
+      "source": "Dev.to",
+      "published_at": "2026-12-08T23:21:52Z",
+      "summary": "Self-hosted Git push deployment solution with dashboard, rollback, and health checks, a platform engineering tool.",
+      "tags": [
+        "CI/CD",
+        "Platform Engineering",
+        "DevOps"
+      ],
+      "relevance_score": 0.88
+    },
+    {
+      "id": "ff5d863a6596a95c725ee3a16d90328d",
+      "title": "Anthropic wants to kill shared API keys — and give AI agents their own identities",
+      "url": "https://thenewstack.io/anthropic-agent-identity-wag/",
+      "source": "The New Stack",
+      "published_at": "2026-12-08T22:55:44+00:00",
+      "summary": "Anthropic proposes replacing shared API keys with individual identities for AI agents, improving accountability and access control in agent ecosystems.",
+      "tags": [
+        "AI",
+        "Security",
+        "LLMOps",
+        "Platform Engineering"
+      ],
+      "relevance_score": 0.85
+    },
+    {
+      "id": "f75eb8769584117c39b04d771d61c9af",
+      "title": "langchain-ai/langgraph: langgraph==1.3.0",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.0",
+      "source": "GitHub Releases (langchain-ai)",
+      "published_at": "2026-12-08T22:33:18+00:00",
+      "summary": "",
+      "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "bbd5f5963ec2079617bbe7c0235edaca",
+      "title": "Viral month data transfer costs on the new AWS Amplify and other hosts",
+      "url": "https://aws.amazon.com/blogs/devops/viral-month-data-transfer-costs-on-the-new-aws-amplify-and-other-hosts/",
+      "source": "AWS Blog",
+      "published_at": "2026-12-08T20:55:32+00:00",
+      "summary": "Reports unusually high data transfer costs observed on AWS Amplify and comparable hosting services.",
+      "tags": [
+        "Cloud"
+      ],
+      "relevance_score": 0.5
+    },
+    {
+      "id": "d00823666e5b95bfff203e30c05bedb7",
+      "title": "apache/airflow: providers-snowflake/6.22.0",
+      "url": "https://github.com/apache/airflow/releases/tag/providers-snowflake%2F6.22.0",
+      "source": "GitHub Releases (apache)",
+      "published_at": "2026-12-08T20:01:59+00:00",
+      "summary": "Apache Airflow providers-snowflake 6.22.0 release, Snowflake data warehouse integration.",
+      "tags": [
+        "DevOps",
+        "Platform Engineering"
+      ],
+      "relevance_score": 0.7
+    },
+    {
+      "id": "b631b984949805eef21d01d9ffe97094",
+      "title": "apache/airflow: providers-standard/1.22.1",
+      "url": "https://github.com/apache/airflow/releases/tag/providers-standard%2F1.22.1",
+      "source": "GitHub Releases (apache)",
+      "published_at": "2026-12-08T20:01:59+00:00",
+      "summary": "Apache Airflow providers-standard 1.22.1 release, standard provider package updates.",
+      "tags": [
+        "DevOps",
+        "Platform Engineering"
+      ],
+      "relevance_score": 0.7
+    },
+    {
+      "id": "e18578a7836e1c82a7fa05c8d1e64ab3",
+      "title": "apache/airflow: providers-trino/7.0.1",
+      "url": "https://github.com/apache/airflow/releases/tag/providers-trino%2F7.0.1",
+      "source": "GitHub Releases (apache)",
+      "published_at": "2026-12-08T20:01:59+00:00",
+      "summary": "Apache Airflow providers-trino 7.0.1 release, adding Trino integration for data querying.",
+      "tags": [
+        "DevOps",
+        "Platform Engineering"
+      ],
+      "relevance_score": 0.7
+    },
+    {
+      "id": "cbeb87b7b30fa6f5f2cd2db6bb5923c4",
+      "title": "Scaling LLM inference faster on Amazon EKS with NVIDIA ModelExpress and EFA",
+      "url": "https://aws.amazon.com/blogs/containers/scaling-llm-inference-faster-on-amazon-eks-with-nvidia-modelexpress-and-efa/",
+      "source": "AWS Blog (Containers)",
+      "published_at": "2026-12-08T18:57:09+00:00",
+      "summary": "",
+      "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "1af525c1ee029745509d0fd3bc8ead84",
+      "title": "ollama/ollama: v0.40.22",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1",
+      "source": "GitHub Releases (ollama)",
+      "published_at": "2026-12-08T18:24:16+00:00",
+      "summary": "Ollama v0.40.22 updates the local LLM runtime with model management improvements for AI/ML workloads.",
+      "tags": [
+        "AI",
+        "LLMOps",
+        "MLOps",
+        "DevOps",
+        "Platform Engineering",
+        "Containers"
+      ],
+      "relevance_score": 0.85
+    },
+    {
+      "id": "97e6263d268df7c00a4b14122aaa6d62",
+      "title": "Linux kernel CVE-2026-143532: who can hijack a TCP port, and how to fix it",
+      "url": "https://dev.to/axrisi/linux-kernel-cve-2026-143532-who-can-hijack-a-tcp-port-and-how-to-fix-it-55k9",
+      "source": "Dev.to",
+      "published_at": "2026-12-08T18:15:00Z",
+      "summary": "Details a Linux kernel CVE that allows TCP port hijacking and provides remediation steps.",
+      "tags": [
+        "Security"
+      ],
+      "relevance_score": 0.5
+    },
+    {
+      "id": "e35018fff57a18897e98ebbf4527c2e6",
+      "title": "Ringleader helps you safely wrangle your AI agents from your smartphone",
+      "url": "https://thenewstack.io/ringleader-ai-agent-workstations/",
+      "source": "The New Stack",
+      "published_at": "2026-12-08T16:36:12+00:00",
+      "summary": "Ringleader offers a mobile-first dashboard to monitor and manage fleets of AI agents, focusing on safety controls and operational visibility.",
+      "tags": [
+        "AI",
+        "Platform Engineering",
+        "Security",
+        "DevOps"
+      ],
+      "relevance_score": 0.75
+    },
+    {
+      "id": "462fc43b6d93baa88a4e5e4db6a9147c",
+      "title": "langchain-ai/langgraph: langgraph-cli==0.4.45",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.45",
+      "source": "GitHub Releases (langchain-ai)",
+      "published_at": "2026-12-01T20:56:52+00:00",
+      "summary": "",
+      "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "e148dc5f8d99477e418081c87024941e",
+      "title": "Boundary 1.2 secures and enforces guardrails for AI agent access",
+      "url": "https://www.hashicorp.com/blog/boundary-12-secures-and-enforces-guardrails-for-ai-agent-access",
+      "source": "HashiCorp Blog",
+      "published_at": "2026-11-30T08:00:00+00:00",
+      "summary": "Boundary 1.2 introduces guardrails for AI agent access, securing credential-less connections with policy enforcement.",
+      "tags": [
+        "Security",
+        "AI",
+        "Platform Engineering",
+        "DevOps"
+      ],
+      "relevance_score": 0.9
     }
   ]
 }
