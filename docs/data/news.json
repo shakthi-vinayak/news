@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T17:05:41Z",
+  "generated_at": "2026-12-16T23:59:49Z",
   "items": [
     {
       "id": "da5f1b43cf4f3e3ee7e2c5eb41230799",
@@ -1232,19 +1232,6 @@
       "relevance_score": 0.0
     },
     {
-      "id": "159da7e01ad098fdd30162b32e60cd65",
-      "title": "langchain-ai/langchain: langchain-core==1.9.3",
-      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.3",
-      "source": "GitHub Releases (langchain-ai)",
-      "published_at": "2026-12-09T19:30:10+00:00",
-      "summary": "LangChain core library release providing foundational components for LLM application development.",
-      "tags": [
-        "AI",
-        "LLMOps"
-      ],
-      "relevance_score": 0.9
-    },
-    {
       "id": "f8dda2e5e18f1a1fd753c7ed8f791e23",
       "title": "Guardrails for AI agents: AWS managed proactive controls in CloudFormation and CDK",
       "url": "https://aws.amazon.com/blogs/devops/guardrails-for-ai-agents-aws-managed-proactive-controls-in-cloudformation-and-cdk/",
@@ -1253,36 +1240,6 @@
       "summary": "",
       "tags": [],
       "relevance_score": 0.0
-    },
-    {
-      "id": "b59681a7eca6da839aa1662b99dcf27f",
-      "title": "A Google DeepMind engineer deleted 90% of his AI agent harness — and cut inference costs in half",
-      "url": "https://thenewstack.io/bash-only-agent-harness/",
-      "source": "The New Stack",
-      "published_at": "2026-12-09T18:43:12+00:00",
-      "summary": "A DeepMind engineer replaced a complex agent framework with simple Bash scripts, halving inference costs and improving reliability.",
-      "tags": [
-        "AI",
-        "LLMOps",
-        "Platform Engineering",
-        "SRE"
-      ],
-      "relevance_score": 0.9
-    },
-    {
-      "id": "df43f69594676b0250774ba60a33a83a",
-      "title": "prometheus/prometheus: 3.13.7 / 2026-12-09",
-      "url": "https://github.com/prometheus/prometheus/releases/tag/v3.13.7",
-      "source": "GitHub Releases (prometheus)",
-      "published_at": "2026-12-09T17:47:15+00:00",
-      "summary": "Prometheus 3.13.7 releases with bug fixes and stability improvements for metrics collection and monitoring.",
-      "tags": [
-        "Observability",
-        "SRE",
-        "DevOps",
-        "Platform Engineering"
-      ],
-      "relevance_score": 0.9
     },
     {
       "id": "c5126071c89f077f3e72a39a68c457b0",
@@ -2906,6 +2863,151 @@
       "published_at": "2026-12-16T00:00:00+00:00",
       "summary": "",
       "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "714e6a1ff5564ac788a95c7521cb17d2",
+      "title": "ollama/ollama: v0.40.23",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23",
+      "source": "GitHub Releases (ollama)",
+      "published_at": "2026-12-16T23:54:15+00:00",
+      "summary": "",
+      "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "193d6436590a315a25d78bee9c71e472",
+      "title": "Google’s Gemini Live Duplex 1 can listen, watch, and talk at the same time",
+      "url": "https://thenewstack.io/gemini-live-duplex-voice/",
+      "source": "The New Stack",
+      "published_at": "2026-12-16T23:01:14+00:00",
+      "summary": "",
+      "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "32ac3374e3459c6bea2f2158e1865a1c",
+      "title": "Anthropic wants AI agents to control physical hardware — interest was 46 times higher than expected",
+      "url": "https://thenewstack.io/anthropic-arm-hardware-standard/",
+      "source": "The New Stack",
+      "published_at": "2026-12-16T22:25:06+00:00",
+      "summary": "",
+      "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "1c0938df9a6c3eec3f21d22a7e30422c",
+      "title": "ollama/ollama: v0.40.23-rc4: mlxrunner: bypass the file cache for near-capacity Metal loads (#20593)",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc4",
+      "source": "GitHub Releases (ollama)",
+      "published_at": "2026-12-16T20:31:46+00:00",
+      "summary": "",
+      "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "f774adb2226f2291fa30b86b680015dc",
+      "title": "Treat Playbooks Like Code: Versioning and CI for Production Agents",
+      "url": "https://devops.com/treat-playbooks-like-code-versioning-and-ci-for-production-agents",
+      "source": "DevOps.com",
+      "published_at": "2026-12-16T20:13:50+00:00",
+      "summary": "",
+      "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "c7c3d8a06461f119f9994636f6d06dc3",
+      "title": "ollama/ollama: v0.40.23-rc3: mlx: add GLM 5.3 and 5.3 Flash support (#20439)",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc3",
+      "source": "GitHub Releases (ollama)",
+      "published_at": "2026-12-16T19:56:31+00:00",
+      "summary": "",
+      "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "bd131311704df447a2e2a56f1742e040",
+      "title": "Developers are putting AI agents to work. Can they see the full picture?",
+      "url": "https://thenewstack.io/opensearchcon-2027-europe-speaker-proposals/",
+      "source": "The New Stack",
+      "published_at": "2026-12-16T18:05:47+00:00",
+      "summary": "",
+      "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "ccf6b98427830db43d28376568d296cd",
+      "title": "langchain-ai/langgraph: langgraph==1.3.4",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.4",
+      "source": "GitHub Releases (langchain-ai)",
+      "published_at": "2026-12-16T17:53:02+00:00",
+      "summary": "",
+      "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "20a0ff33cd12c15253f70fb86d9ce9ba",
+      "title": "Google gave researchers 48 hours with Gemini Titanium — they found more than 100 zero-days",
+      "url": "https://thenewstack.io/gemini-titanium-cybersecurity-model/",
+      "source": "The New Stack",
+      "published_at": "2026-12-16T17:52:46+00:00",
+      "summary": "",
+      "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "94ebd3b798711e1145688be93b71c606",
+      "title": "langchain-ai/langgraph: langgraph-checkpoint==4.4.1",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.1",
+      "source": "GitHub Releases (langchain-ai)",
+      "published_at": "2026-12-16T17:15:24+00:00",
+      "summary": "",
+      "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "33b3c2f7466a1f8f9942cb93d15e4fc5",
+      "title": "Kubernetes 1.38 conditional authorization, explained with Cedar",
+      "url": "https://thenewstack.io/kubernetes-conditional-authorization-cedar/",
+      "source": "The New Stack",
+      "published_at": "2026-12-16T17:00:32+00:00",
+      "summary": "",
+      "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "67ced34a9a15335af4f74b93dc1b3d86",
+      "title": "11 tech leaders share their best advice for developers in the age of AI agents",
+      "url": "https://thenewstack.io/developer-advice-ai-agents/",
+      "source": "The New Stack",
+      "published_at": "2026-12-16T17:00:00+00:00",
+      "summary": "",
+      "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "c1cfa9d9b8661bbf777b98e418c4c489",
+      "title": "ollama/ollama: v0.40.23-rc2: ci: install Windows dependencies from the runner temp dir (#20565)",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc2",
+      "source": "GitHub Releases (ollama)",
+      "published_at": "2026-12-16T06:11:28+00:00",
+      "summary": "",
+      "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "bf6d909d15ab36e012ea75f16bb9b3a4",
+      "title": "2026 gave agents write access. The controls that held sat outside the model.",
+      "url": "https://dev.to/_firelinks/2026-gave-agents-write-access-the-controls-that-held-sat-outside-the-model-15pp",
+      "source": "Dev.to",
+      "published_at": "2026-12-15T18:08:17Z",
+      "summary": "A look back at the year in agents, supply chain, outages and regulation, and the dates already on the 2027 calendar.",
+      "tags": [
+        "ai",
+        "security",
+        "devops",
+        "career"
+      ],
       "relevance_score": 0.0
     }
   ]
