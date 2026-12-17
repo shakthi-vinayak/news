@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T18:58:46Z",
+  "generated_at": "2026-12-17T23:33:15Z",
   "items": [
     {
       "id": "da5f1b43cf4f3e3ee7e2c5eb41230799",
@@ -862,16 +862,6 @@
       "relevance_score": 0.0
     },
     {
-      "id": "ca8a5834067c304844c0f253c06ada29",
-      "title": "The Trust Layer: Securing Agentic AI with Docker AI Governance",
-      "url": "https://www.docker.com/blog/agentic-ai-security-docker-governance/",
-      "source": "Docker Blog",
-      "published_at": "2026-11-18T14:00:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
-    },
-    {
       "id": "f965a64e8be174f86991b89e0aaaeb6b",
       "title": "Running GitHub Actions runners with Amazon EKS Auto Mode",
       "url": "https://aws.amazon.com/blogs/containers/running-github-actions-runners-with-amazon-eks-auto-mode/",
@@ -1122,16 +1112,6 @@
       "relevance_score": 0.0
     },
     {
-      "id": "6f43febf1d974a08087ad7168c322f37",
-      "title": "How to Use Docker Sandboxes with Aider",
-      "url": "https://www.docker.com/blog/docker-sandboxes-aider/",
-      "source": "Docker Blog",
-      "published_at": "2026-12-08T14:00:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
-    },
-    {
       "id": "53ab2668d0dce367b30db470fdf6591c",
       "title": "Terraform Enterprise 2.1: Advancing governance, automation, and infrastructure operations",
       "url": "https://www.hashicorp.com/blog/terraform-enterprise-21-advancing-governance-automation-and-infrastructure-operat",
@@ -1290,89 +1270,6 @@
       "summary": "",
       "tags": [],
       "relevance_score": 0.0
-    },
-    {
-      "id": "ab95fa5ea75d5e92469aac0fb223199b",
-      "title": "Deploying Apache Cassandra as a Self-Hosted Amazon Keyspaces Alternative",
-      "url": "https://dev.to/vultr/deploying-apache-cassandra-as-a-self-hosted-amazon-keyspaces-alternative-55lk",
-      "source": "Dev.to",
-      "published_at": "2026-12-10T23:28:26Z",
-      "summary": "Walks through self-hosting Apache Cassandra on Vultr as a drop-in replacement for Amazon Keyspaces, comparing costs, performance, and operational overhead.",
-      "tags": [
-        "Cloud",
-        "Platform Engineering",
-        "Containers",
-        "DevOps"
-      ],
-      "relevance_score": 0.8
-    },
-    {
-      "id": "38535342df5d4f411a617569807ebcb0",
-      "title": "Deploying Volcano as an AWS Batch Alternative",
-      "url": "https://dev.to/vultr/deploying-volcano-as-an-aws-batch-alternative-lmd",
-      "source": "Dev.to",
-      "published_at": "2026-12-10T23:25:03Z",
-      "summary": "Guides deploying Volcano, a Kubernetes batch scheduler, as a self-managed alternative to AWS Batch on Vultr, covering installation and job queue configuration.",
-      "tags": [
-        "Kubernetes",
-        "Cloud",
-        "Platform Engineering",
-        "Containers"
-      ],
-      "relevance_score": 0.85
-    },
-    {
-      "id": "9de7de062b3b0418ddc506c005e5e37a",
-      "title": "langchain-ai/langchain: langchain-core==1.9.4",
-      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.4",
-      "source": "GitHub Releases (langchain-ai)",
-      "published_at": "2026-12-10T21:01:42+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
-    },
-    {
-      "id": "f4961035936f2c4125739a20a42db65b",
-      "title": "Cloudflare now creates 500,000 Git repositories a day — and AI agents are driving the surge",
-      "url": "https://thenewstack.io/cloudflare-artifacts-git-repos/",
-      "source": "The New Stack",
-      "published_at": "2026-12-10T20:50:59+00:00",
-      "summary": "Cloudflare's massive Git repository growth driven by AI agents illustrates the convergence of cloud platforms, CI/CD, and AI automation.",
-      "tags": [
-        "Cloud",
-        "AI",
-        "CI/CD",
-        "Platform Engineering"
-      ],
-      "relevance_score": 0.9
-    },
-    {
-      "id": "aae1a084d43d1ae82afaf62972f379a0",
-      "title": "Why Did I Build Squidly, a GitHub Actions Dashboard?",
-      "url": "https://dev.to/fralps/why-did-i-build-squidly-a-github-actions-dashboard-9df",
-      "source": "Dev.to",
-      "published_at": "2026-12-10T19:56:59Z",
-      "summary": "The story behind Squidly: why a developer juggling many repositories built one dashboard to follow every GitHub Actions workflow in one place.",
-      "tags": [
-        "showdev",
-        "githubactions",
-        "devops",
-        "cicd"
-      ],
-      "relevance_score": 0.0
-    },
-    {
-      "id": "5a37586d6213add0302c6acdd414a920",
-      "title": "Why Fivetran thinks your AI agents need a dictionary",
-      "url": "https://thenewstack.io/anjan-kundavaram-fivetran-interview/",
-      "source": "The New Stack",
-      "published_at": "2026-12-10T19:04:38+00:00",
-      "summary": "Fivetran argues AI agents require semantic dictionaries for reliable data integration, emphasizing metadata management in AI platforms.",
-      "tags": [
-        "AI",
-        "Platform Engineering"
-      ],
-      "relevance_score": 0.8
     },
     {
       "id": "9bded1af6932c01047c4ce658479fb8e",
@@ -2911,6 +2808,46 @@
         "devops",
         "ai"
       ],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "c6f53f0559931e9651805c111fea1580",
+      "title": "ollama/ollama: v0.40.24",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0",
+      "source": "GitHub Releases (ollama)",
+      "published_at": "2026-12-17T22:05:01+00:00",
+      "summary": "",
+      "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "c22e05e55657ef4d1861fcc18427f1f7",
+      "title": "How to Use Docker Sandboxes with Cline",
+      "url": "https://www.docker.com/blog/docker-sandboxes-cline/",
+      "source": "Docker Blog",
+      "published_at": "2026-12-17T19:30:00+00:00",
+      "summary": "",
+      "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "0c3656886e2b0435cd63f1988e5bac01",
+      "title": "Claude and Gemini worked better together — Letta’s agent swarm shows why",
+      "url": "https://thenewstack.io/letta-multi-model-swarm/",
+      "source": "The New Stack",
+      "published_at": "2026-12-17T19:27:54+00:00",
+      "summary": "",
+      "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "c78fd96d5fecd7e50679df07f3c554ba",
+      "title": "Hydrolix wants to give AI security agents a longer, searchable memory",
+      "url": "https://thenewstack.io/hydrolix-searchable-security-data/",
+      "source": "The New Stack",
+      "published_at": "2026-12-17T19:25:40+00:00",
+      "summary": "",
+      "tags": [],
       "relevance_score": 0.0
     }
   ]
