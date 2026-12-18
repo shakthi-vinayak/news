@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:31:27Z",
+  "generated_at": "2026-12-18T18:47:45Z",
   "items": [
     {
       "id": "da5f1b43cf4f3e3ee7e2c5eb41230799",
@@ -892,16 +892,6 @@
       "relevance_score": 0.0
     },
     {
-      "id": "f0a2609d9b70f886ec68f3ddf3157b65",
-      "title": "Meet the New Docker: Built to Run on Trust",
-      "url": "https://www.docker.com/blog/meet-the-new-docker-built-to-run-on-trust/",
-      "source": "Docker Blog",
-      "published_at": "2026-11-19T17:00:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
-    },
-    {
       "id": "7cb488a2086c64efacd117aa6b894361",
       "title": "Announcing custom execution roles for AWS CloudFormation StackSets",
       "url": "https://aws.amazon.com/blogs/devops/announcing-custom-execution-roles-for-aws-cloudformation-stacksets/",
@@ -1212,31 +1202,11 @@
       "relevance_score": 0.0
     },
     {
-      "id": "183b0fdc901910a1c0e3ef88e37cee5a",
-      "title": "Zero-Trust Telemetry: Stopping AI-powered poisoning attacks on observability pipelines",
-      "url": "https://www.cncf.io/blog/2026/12/09/zero-trust-telemetry-stopping-ai-powered-poisoning-attacks-on-observability-pipelines/",
-      "source": "CNCF Blog",
-      "published_at": "2026-12-10T00:30:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
-    },
-    {
       "id": "6ec5bc6bb0a9da8337df97ffc73a150a",
       "title": "Try your Google AI Ultra plan in eligible coding agents",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
       "source": "Google AI Blog",
       "published_at": "2026-12-09T22:30:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
-    },
-    {
-      "id": "1772042c3324038bf4205a7795e714ac",
-      "title": "ollama/ollama: v0.40.22",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
-      "source": "GitHub Releases (ollama)",
-      "published_at": "2026-12-11T15:53:01+00:00",
       "summary": "",
       "tags": [],
       "relevance_score": 0.0
@@ -1322,31 +1292,6 @@
       "published_at": "2026-12-11T15:19:49+00:00",
       "summary": "",
       "tags": [],
-      "relevance_score": 0.0
-    },
-    {
-      "id": "760d77fdddb4a5518b5a884ea24fa111",
-      "title": "langchain-ai/langchain: langchain-mistralai==1.2.1",
-      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-mistralai%3D%3D1.2.1",
-      "source": "GitHub Releases (langchain-ai)",
-      "published_at": "2026-12-11T15:17:22+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
-    },
-    {
-      "id": "1ecd5d668d2fa7768f71538f3928c783",
-      "title": "What running a software factory on our own open source repos actually looks like",
-      "url": "https://dev.to/markoa/what-running-a-software-factory-on-our-own-open-source-repos-actually-looks-like-4796",
-      "source": "Dev.to",
-      "published_at": "2026-12-11T14:48:39Z",
-      "summary": "Full disclosure upfront: I'm one of the co-founders of SuperPlane, an open source workflow engine for...",
-      "tags": [
-        "ai",
-        "opensource",
-        "showdev",
-        "devops"
-      ],
       "relevance_score": 0.0
     },
     {
@@ -2849,14 +2794,14 @@
       "url": "https://dev.to/pierrelaurentmedori/every-build-was-a-dependency-upgrade-we-froze-ours-when-our-agent-left-the-allowlist-3oa0",
       "source": "Dev.to",
       "published_at": "2026-12-17T12:51:30Z",
-      "summary": "Describes how an AI agent's unchecked dependency upgrades broke builds, leading the team to freeze dependencies and implement allowlist controls.",
+      "summary": "On the morning of October 13, minutes after a deploy, my Claude Code session ran a read-only check on...",
       "tags": [
-        "AI",
-        "DevOps",
-        "CI/CD",
-        "LLMOps"
+        "python",
+        "devops",
+        "dependencies",
+        "ai"
       ],
-      "relevance_score": 0.85
+      "relevance_score": 0.0
     },
     {
       "id": "bcee3fe6322d555c9c11f82050c657c8",
@@ -2956,6 +2901,181 @@
         "devops",
         "programming"
       ],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "cab04f2d8751d58a300a450d5edcb188",
+      "title": "OpenAI’s new voice agent can hear you say ‘stop’ and keep working anyway",
+      "url": "https://thenewstack.io/openai-gpt-live-video/",
+      "source": "The New Stack",
+      "published_at": "2026-12-18T18:10:53+00:00",
+      "summary": "",
+      "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "a44194df52dc9ddb53f462e56edf1ce6",
+      "title": "How to choose the best coding LLM for your team",
+      "url": "https://thenewstack.io/choose-best-coding-llm/",
+      "source": "The New Stack",
+      "published_at": "2026-12-18T18:00:00+00:00",
+      "summary": "",
+      "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "9a81588574e838d3f7b4027d8827a626",
+      "title": "ChatGPT outgrew Markdown, and HTML was too slow. So OpenAI built a compiler for a more intelligent UI",
+      "url": "https://thenewstack.io/chatgpt-intelligent-ui-compiler/",
+      "source": "The New Stack",
+      "published_at": "2026-12-18T17:00:00+00:00",
+      "summary": "",
+      "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "51873829b13e6c8d7168f709bd519947",
+      "title": "What we shipped on Docker Hub in 2026",
+      "url": "https://www.docker.com/blog/what-we-shipped-on-docker-hub-in-2026/",
+      "source": "Docker Blog",
+      "published_at": "2026-12-18T17:00:00+00:00",
+      "summary": "",
+      "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "5094baa56d4fb49a61719eff8f891fc9",
+      "title": "Google’s Gemini Helium arrives 5 weeks after Hydrogen: same price, better benchmarks, fewer tokens",
+      "url": "https://thenewstack.io/google-gemini-helium-model/",
+      "source": "The New Stack",
+      "published_at": "2026-12-18T16:53:08+00:00",
+      "summary": "",
+      "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "4f78498e6e08818a020d0ecc32798bdc",
+      "title": "DeepSeek-V4.1-Flash-1214 vs. Claude Haiku 5.5: One wins again at a third of the cost",
+      "url": "https://thenewstack.io/deepseek-v4-1-flash-1214-vs-claude-haiku-5-5/",
+      "source": "The New Stack",
+      "published_at": "2026-12-18T16:30:00+00:00",
+      "summary": "",
+      "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "3003a494800ab0f39fb5119edd74e23c",
+      "title": "langchain-ai/langgraph: langgraph==1.3.5",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.5",
+      "source": "GitHub Releases (langchain-ai)",
+      "published_at": "2026-12-18T16:12:26+00:00",
+      "summary": "",
+      "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "116ef322bed9d002ca9ac8356a37a762",
+      "title": "langchain-ai/langgraph: langgraph-prebuilt==1.2.0",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/prebuilt%3D%3D1.2.0",
+      "source": "GitHub Releases (langchain-ai)",
+      "published_at": "2026-12-18T16:06:58+00:00",
+      "summary": "",
+      "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "9868d240ddb643bd5c1d1cb7095e1a63",
+      "title": "Perplexity’s new coding agent outscores Claude Code and Antigravity on a leading coding benchmark",
+      "url": "https://thenewstack.io/perplexity-engineering-coding-agent/",
+      "source": "The New Stack",
+      "published_at": "2026-12-18T16:01:47+00:00",
+      "summary": "",
+      "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "f4533ace2ce63d05a14768687c85d4dd",
+      "title": "Cost observability is the missing link between your AI pipeline and your CFO",
+      "url": "https://thenewstack.io/ai-cost-observability-cfo/",
+      "source": "The New Stack",
+      "published_at": "2026-12-18T16:00:00+00:00",
+      "summary": "",
+      "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "6fda644a4cdd49a06ce870011de2369e",
+      "title": "GPT-6.3 Astra vs. Claude Fable 5.2: One wins the rematch at one-tenth the cost",
+      "url": "https://thenewstack.io/gpt-6-3-astra-vs-claude-fable-5-2/",
+      "source": "The New Stack",
+      "published_at": "2026-12-18T15:37:15+00:00",
+      "summary": "",
+      "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "5a35fea48788bb3780403065302c8adc",
+      "title": "Postgres Is Healthy. Can My Agent Use Its Database Yet?",
+      "url": "https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133",
+      "source": "Dev.to",
+      "published_at": "2026-12-18T14:55:00Z",
+      "summary": "PostgreSQL said it was accepting connections. My first query immediately failed with relation...",
+      "tags": [
+        "testing",
+        "docker",
+        "postgres",
+        "devops"
+      ],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "e780356e470746e846126a5f4ff30e3c",
+      "title": "langchain-ai/langchain: langchain-fireworks==1.8.2",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.2",
+      "source": "GitHub Releases (langchain-ai)",
+      "published_at": "2026-12-18T14:50:42+00:00",
+      "summary": "",
+      "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "9d752a8134544c296cff3b8bc5fc234d",
+      "title": "Deploy FastAPI to Cloud Run in an existing Google Cloud project with Encore",
+      "url": "https://dev.to/encore/deploy-fastapi-to-cloud-run-in-an-existing-google-cloud-project-with-encore-djn",
+      "source": "Dev.to",
+      "published_at": "2026-12-18T14:10:57Z",
+      "summary": "Deploy a FastAPI service to Cloud Run with Encore, keep your existing Google Cloud project and verify which routes are public.",
+      "tags": [
+        "python",
+        "fastapi",
+        "gcp",
+        "devops"
+      ],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "0a01eb97912ac220c7700383515a5878",
+      "title": "The Dashboard Was Green. The Data Was 47 Minutes Old.",
+      "url": "https://dev.to/le_beltagy/the-dashboard-was-green-the-data-was-47-minutes-old-30ej",
+      "source": "Dev.to",
+      "published_at": "2026-12-18T13:18:36Z",
+      "summary": "At 06:47, the pump dashboard turned green. The field link had just come back. The first vibration...",
+      "tags": [
+        "iot",
+        "devops",
+        "python",
+        "testing"
+      ],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "28b92f87ad617ed42c83b71c33606ae3",
+      "title": "Istio PQC Update",
+      "url": "https://www.cncf.io/blog/2026/12/18/istio-pqc-update/",
+      "source": "CNCF Blog",
+      "published_at": "2026-12-18T12:30:00+00:00",
+      "summary": "",
+      "tags": [],
       "relevance_score": 0.0
     }
   ]
