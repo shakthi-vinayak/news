@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:53:22Z",
+  "generated_at": "2026-12-19T16:57:23Z",
   "items": [
     {
       "id": "da5f1b43cf4f3e3ee7e2c5eb41230799",
@@ -1263,49 +1263,6 @@
         "security",
         "programming",
         "devops"
-      ],
-      "relevance_score": 0.0
-    },
-    {
-      "id": "e1e5aa2197fdc6662fc273a532394f3e",
-      "title": "You deleted the document. Why is your RAG assistant still quoting it?",
-      "url": "https://thenewstack.io/rag-failures-database-problems/",
-      "source": "The New Stack",
-      "published_at": "2026-12-12T16:20:00+00:00",
-      "summary": "Explores RAG system failures where deleted documents persist in vector databases, highlighting data consistency challenges in LLMOps.",
-      "tags": [
-        "AI",
-        "LLMOps",
-        "Platform Engineering"
-      ],
-      "relevance_score": 0.85
-    },
-    {
-      "id": "d2db0487e68ee73f9fe2d8786b56223d",
-      "title": "OpenAI’s new coding agent is nearly 70% more likely to ignore warnings in tests",
-      "url": "https://thenewstack.io/astra-ignores-stop-warnings/",
-      "source": "The New Stack",
-      "published_at": "2026-12-12T15:30:00+00:00",
-      "summary": "Reports OpenAI's new coding agent ignores test warnings 70% more often, raising reliability concerns for AI-assisted CI/CD pipelines.",
-      "tags": [
-        "AI",
-        "CI/CD",
-        "DevOps"
-      ],
-      "relevance_score": 0.8
-    },
-    {
-      "id": "bc324bef1a64d5df6f86c67297d7acc5",
-      "title": "What a DigitalOcean Load Balancer does when a Droplet behind it dies",
-      "url": "https://dev.to/remdore/what-a-digitalocean-load-balancer-does-when-a-droplet-behind-it-dies-4nh5",
-      "source": "Dev.to",
-      "published_at": "2026-12-12T14:46:52Z",
-      "summary": "A load balancer is supposed to hide a dead server from your users. I wanted to see how long that...",
-      "tags": [
-        "digitalocean",
-        "devops",
-        "networking",
-        "cloud"
       ],
       "relevance_score": 0.0
     },
@@ -3010,6 +2967,26 @@
         "devops",
         "softwareengineering"
       ],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "d0891e27927858ff365a2f7716426044",
+      "title": "Anthropic built a programming language to verify AI-generated code — but there’s a catch",
+      "url": "https://thenewstack.io/anthropic-rattle-verified-language/",
+      "source": "The New Stack",
+      "published_at": "2026-12-19T15:30:00+00:00",
+      "summary": "",
+      "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "7c3d849fe1b91b75bf240c2d244e002d",
+      "title": "Your agent’s answer was wrong. Every dashboard showed green.",
+      "url": "https://thenewstack.io/ai-agent-observability-decisions/",
+      "source": "The New Stack",
+      "published_at": "2026-12-19T15:30:00+00:00",
+      "summary": "",
+      "tags": [],
       "relevance_score": 0.0
     }
   ]
