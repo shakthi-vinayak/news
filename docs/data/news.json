@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T17:13:01Z",
+  "generated_at": "2026-12-24T22:46:26Z",
   "items": [
     {
       "id": "da5f1b43cf4f3e3ee7e2c5eb41230799",
@@ -1202,41 +1202,11 @@
       "relevance_score": 0.0
     },
     {
-      "id": "c6f53f0559931e9651805c111fea1580",
-      "title": "ollama/ollama: v0.40.24",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0",
-      "source": "GitHub Releases (ollama)",
-      "published_at": "2026-12-17T22:05:01+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
-    },
-    {
       "id": "c22e05e55657ef4d1861fcc18427f1f7",
       "title": "How to Use Docker Sandboxes with Cline",
       "url": "https://www.docker.com/blog/docker-sandboxes-cline/",
       "source": "Docker Blog",
       "published_at": "2026-12-17T19:30:00+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
-    },
-    {
-      "id": "0c3656886e2b0435cd63f1988e5bac01",
-      "title": "Claude and Gemini worked better together — Letta’s agent swarm shows why",
-      "url": "https://thenewstack.io/letta-multi-model-swarm/",
-      "source": "The New Stack",
-      "published_at": "2026-12-17T19:27:54+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
-    },
-    {
-      "id": "c78fd96d5fecd7e50679df07f3c554ba",
-      "title": "Hydrolix wants to give AI security agents a longer, searchable memory",
-      "url": "https://thenewstack.io/hydrolix-searchable-security-data/",
-      "source": "The New Stack",
-      "published_at": "2026-12-17T19:25:40+00:00",
       "summary": "",
       "tags": [],
       "relevance_score": 0.0
@@ -1298,16 +1268,6 @@
         "DevOps"
       ],
       "relevance_score": 0.65
-    },
-    {
-      "id": "9e6ea28cdd47e95bc74e1c0d2098771d",
-      "title": "ollama/ollama: v0.40.24-rc0: model/renderers: support MolmoWeb2 browser actions (#20604)",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0",
-      "source": "GitHub Releases (ollama)",
-      "published_at": "2026-12-17T20:00:19+00:00",
-      "summary": "",
-      "tags": [],
-      "relevance_score": 0.0
     },
     {
       "id": "93b15d050cdbf8beebddfec89515909b",
@@ -1403,21 +1363,6 @@
         "DevOps"
       ],
       "relevance_score": 0.94
-    },
-    {
-      "id": "d39f54c579af9553fa6fbc48da068b57",
-      "title": "MCP v2.4.0: Audit Your Filesystem, Git and Fetch Servers",
-      "url": "https://dev.to/mudassirworks/mcp-v240-audit-your-filesystem-git-and-fetch-servers-5fl4",
-      "source": "Dev.to",
-      "published_at": "2026-12-17T18:35:46Z",
-      "summary": "MCP reference servers v2.4.0 fix six vulnerabilities across filesystem, git and fetch. A four step audit to pin versions, narrow scope and gate it in CI.",
-      "tags": [
-        "ai",
-        "security",
-        "devops",
-        "programming"
-      ],
-      "relevance_score": 0.0
     },
     {
       "id": "cab04f2d8751d58a300a450d5edcb188",
@@ -2785,6 +2730,81 @@
         "kubernetes",
         "selfhosted",
         "devops"
+      ],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "c89a939018db57bb7ac649a39cdd2c54",
+      "title": "ollama/ollama: v0.40.26",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+      "source": "GitHub Releases (ollama)",
+      "published_at": "2026-12-24T22:08:46+00:00",
+      "summary": "",
+      "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "29e84c3dbafb6c2535ada4be557e9f42",
+      "title": "Claude boosted an open-weight AI agent’s success rate from 6.7% to 77.8% — without retraining it",
+      "url": "https://thenewstack.io/letta-frontiermemory-kimi-benchmark/",
+      "source": "The New Stack",
+      "published_at": "2026-12-24T20:17:09+00:00",
+      "summary": "",
+      "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "ca909e0e8ec39ccf1e783f93a4458fe7",
+      "title": "Best of 2026: Claude Code Can Now Run Your Desktop",
+      "url": "https://devops.com/best-of-2026-claude-code-can-now-run-your-desktop",
+      "source": "DevOps.com",
+      "published_at": "2026-12-24T18:00:00+00:00",
+      "summary": "",
+      "tags": [],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "31b49939c021a98e66e308b0fb005bb6",
+      "title": "CISA KEV in Numbers: 1,861 Exploited CVEs, Who and How Fast",
+      "url": "https://dev.to/devopsdaily/cisa-kev-in-numbers-1861-exploited-cves-who-and-how-fast-1e9",
+      "source": "Dev.to",
+      "published_at": "2026-12-23T15:00:00Z",
+      "summary": "CISA's Known Exploited Vulnerabilities catalog (KEV) had 1,861 entries on December 22, 2026. We...",
+      "tags": [
+        "devops",
+        "security",
+        "cve",
+        "cisakev"
+      ],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "dfdcc1141fe177bc464bf85e98ccef77",
+      "title": "My watchdog said \"all good\" 1,961 times in a row. Five agents were cut off from their work queue.",
+      "url": "https://dev.to/noppadonb/my-watchdog-said-all-good-1961-times-in-a-row-five-agents-were-cut-off-from-their-work-queue-2cfg",
+      "source": "Dev.to",
+      "published_at": "2026-12-23T02:06:10Z",
+      "summary": "I run a group of coding agents on one Windows machine. A watchdog checks them every five minutes,...",
+      "tags": [
+        "devops",
+        "monitoring",
+        "ai",
+        "python"
+      ],
+      "relevance_score": 0.0
+    },
+    {
+      "id": "9fa844edb7982ac203469d9d3653a801",
+      "title": "OpenObserve vs Loki vs Elasticsearch: 30M Logs, Measured",
+      "url": "https://dev.to/devopsdaily/openobserve-vs-loki-vs-elasticsearch-30m-logs-measured-4md6",
+      "source": "Dev.to",
+      "published_at": "2026-12-22T07:07:00Z",
+      "summary": "We loaded the same 30 million log lines into OpenObserve, Grafana Loki and Elasticsearch, each on its...",
+      "tags": [
+        "devops",
+        "logging",
+        "observability",
+        "openobserve"
       ],
       "relevance_score": 0.0
     }
